@@ -19,9 +19,7 @@ Aside: Lean treats the functions `comp` and `∘` slightly differently because t
 -/
 
 /-- Define the composition of two functions as a multivariable function between function types. -/
-example {A B C : Type}: (B → C) → (A → B) → (A → C) := by
-  sorry
-
+example {A B C : Type}: (B → C) → (A → B) → A → C := fun g f a ↦ g (f a)
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.
 

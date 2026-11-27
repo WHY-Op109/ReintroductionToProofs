@@ -1,11 +1,9 @@
 FROM mcr.microsoft.com/devcontainers/javascript-node:26-bookworm
 
-# The game server (leangame). The `main` branch is used because the game uses a Lean release
-# candidate, and leangame only has tags for stable Lean versions. It finds the game as a sibling
-# folder in `/workspaces`, which only root can write to. Docker caches this step: to get a newer
-# `main`, rebuild without cache.
+# Install the game server release matching the Lean toolchain. It finds the game as a
+# sibling folder in `/workspaces`, which only root can write to.
 COPY lean-toolchain /tmp/lean-toolchain
-RUN git clone --depth 1 --branch main https://github.com/leanprover-community/lean4game.git /workspaces/leangame \
+RUN git clone --depth 1 --branch "$(cut -d: -f2 /tmp/lean-toolchain)" https://github.com/leanprover-community/lean4game.git /workspaces/leangame \
   && chown -R node:node /workspaces/leangame
 
 USER node

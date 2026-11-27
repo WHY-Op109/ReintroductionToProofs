@@ -18,14 +18,14 @@ def LocalGameServer : Dependency := {
 
 /--
 Use the GameServer version from github.
-The `main` branch is used because GameServer has no tag for Lean release candidates.
+Use the release tag matching the Lean toolchain.
 Deactivate local version with `lake update -R`.
 -/
 def RemoteGameServer : Dependency := {
   name := `GameServer
   scope := "hhu-adam"
-  src? := DependencySrc.git "https://github.com/hhu-adam/GameServer.git" "main" .none
-  version := .git "main"
+  src? := DependencySrc.git "https://github.com/hhu-adam/GameServer.git" leanVersion .none
+  version := .git leanVersion
   opts := ∅
 }
 
@@ -89,5 +89,4 @@ package Game where
 @[default_target]
 lean_lib Game
 
--- `master` is used to follow the newest mathlib, which may be on a Lean release candidate.
-require "leanprover-community" / mathlib @ git "master"
+require "leanprover-community" / mathlib @ git leanVersion

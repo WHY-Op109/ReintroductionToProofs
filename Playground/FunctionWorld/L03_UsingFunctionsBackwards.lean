@@ -13,8 +13,7 @@ Try using the `apply` tactic to solve this level.
 -/
 
 /-- Given a function `f : A → B` and an element `a : A`, there is an element `f a : B` obtained by evaluating the function `f` at `a`. -/
-example {A B : Type} (a : A) (f : A → B) : B := by
-  sorry
+example {A B : Type} (a : A) (f : A → B) : B := f a
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

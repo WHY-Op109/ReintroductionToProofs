@@ -13,8 +13,7 @@ Here the goal is a multivariable function type that takes three inputs &mdash; o
 -/
 
 /-- From a function of two variables, define another function of two variables, where the inputs are swapped. -/
-example {A B C : Type} : (A → B → C) → (B → A → C) := by
-  sorry
+example {A B C : Type} : (A → B → C) → (B → A → C) := fun f b a ↦ (f a) b
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

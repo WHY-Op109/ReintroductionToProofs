@@ -1,7 +1,7 @@
 msgid ""
-msgstr "Project-Id-Version: Game v4.36.0-rc2\n"
+msgstr "Project-Id-Version: Game v4.36.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-16\n"
+"POT-Creation-Date: 2026-11-26\n"
 "Last-Translator: \n"
 "Language-Team: none\n"
 "Language: en\n"
@@ -9,6 +9,42 @@ msgstr "Project-Id-Version: Game v4.36.0-rc2\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Poedit-Basepath: ../..\n"
 "X-Poedit-SearchPath-0: ."
+
+#. §0: `n : ℕ`
+#. §1: `n`
+#. §2: `induction n with d hd`
+#. §3: `n`
+#. §4: `d`
+#. §5: `hd`
+#. §6: ```
+#. 0 + n = n
+#. ```
+#. §7: `induction n with d hd`
+#. §8: `0 + 0 = 0`
+#. §9: `hd : 0 + d = d`
+#. §10: `0 + succ d = succ d`
+#: Game/Levels/NaturalNumbersWorld/L03_Induction.lean:71
+msgid "## Summary\n"
+"\n"
+"If §0 is an object, and the goal mentions §1, then §2\n"
+"attempts to prove the goal by induction on §3, with the inductive\n"
+"variable in the successor case being §4, and the inductive hypothesis being §5.\n"
+"\n"
+"### Example:\n"
+"If the goal is\n"
+"§6\n"
+"\n"
+"then\n"
+"\n"
+"§7\n"
+"\n"
+"will turn it into two goals. The first is §8;\n"
+"the second has an assumption §9 and goal\n"
+"§10.\n"
+"\n"
+"Note that you must prove the first\n"
+"goal before you can access the second one."
+msgstr ""
 
 #. §0: `A × B → C`
 #. §1: `A → B → C`
@@ -25,6 +61,50 @@ msgid "*Currying* is the operation that converts a function of type §0 into a f
 "§4.\n"
 "\n"
 "Note the currying and uncurrying functions are in the library, so can be used (rather than re-defined) in the proof."
+msgstr ""
+
+#: Game/Levels/AdvancedFunctionWorld/L12_BijectiveImpliesInvertible.lean:25
+#: Game/Levels/AdvancedFunctionWorld/L12_BijectiveImpliesInvertible.lean:31
+msgid "A bijective function is invertible."
+msgstr ""
+
+#: Game/Levels/ProductWorld/L08_ComponentFunctions.lean:23
+msgid "A function into a product type decomposes into a pair of component functions."
+msgstr ""
+
+#: Game/Levels/AdvancedFunctionWorld/L08_Bijectivity.lean:33
+msgid "A function is *bijective* if it is both injective and surjective."
+msgstr ""
+
+#. §0: `A ⊕ B → C × D`
+#. §1: `(A → C) × (B → C) × (A → D) × (B → D)`
+#: Game/Levels/CoproductWorld/L08_BossLevel.lean:18
+msgid "A function of type §0 can be broken into component functions of type §1 and conversely the component functions assemble into a function from the coproduct type to the product type."
+msgstr ""
+
+#. §0: `A ⊕ B → C`
+#. §1: `A → C`
+#. §2: `B → C`
+#: Game/Levels/CoproductWorld/L03_ComponentFunctions.lean:21
+msgid "A function of type §0 may be split into component functions of types §1 and §2."
+msgstr ""
+
+#. §0: `f : A → B`
+#. §1: `∀ x y : A, f x = f y → x = y`
+#: Game/Levels/AdvancedFunctionWorld/L05_Injectivity.lean:43
+msgid "A function §0 is *injective* if §1."
+msgstr ""
+
+#. §0: `f : A → B`
+#. §1: `∃ g : B → A, (∀ a : A, g (f a) = a) ∧ (∀ b : B, f (g b) = b)`
+#: Game/Levels/AdvancedFunctionWorld/L09_Invertibility.lean:33
+msgid "A function §0 is *invertible* if §1."
+msgstr ""
+
+#. §0: `f : A → B`
+#. §1: `∀ y : B, ∃ x : A, f x = y`
+#: Game/Levels/AdvancedFunctionWorld/L02_Surjectivity.lean:39
+msgid "A function §0 is *surjective* if §1."
 msgstr ""
 
 #. §0: `f : A ⊕ B → C`
@@ -82,6 +162,16 @@ msgid "A function §0 mapping out of a coproduct type may be *broken apart* into
 "Either §33 or §34 can be used to split into the two cases mentioned above.\n"
 "\n"
 "Both cases will have the same goal type but will have a different context of objects, one of which contains the element §35 and the other of which contains the element §36."
+msgstr ""
+
+#. §0: `f : A → B`
+#. §1: `a : A`
+#. §2: `b : B`
+#. §3: `f a = b`
+#: Game/Levels/AdvancedFunctionWorld/L01_TotalFunctions.lean:24
+#: Game/Levels/AdvancedFunctionWorld/L01_TotalFunctions.lean:30
+msgid "A function §0 must be *total* meaning for each §1 there is some §2 so\n"
+"that §3."
 msgstr ""
 
 #. §0: `h : P ∧ Q`
@@ -144,6 +234,20 @@ msgid "A more involved form of distributivity is also true.\n"
 "Conversely, if either of these four conjunctions holds, then §6 holds and §7 holds.\n"
 "\n"
 "Demonstrate the following logical equivalence."
+msgstr ""
+
+#. §0: `g : X → A`
+#. §1: `h : X → A`
+#. §2: `X`
+#. §3: `A × B`
+#: Game/Levels/ProductWorld/L09_UniversalProperty.lean:29
+msgid "A pair of functions §0 and §1 may be combined into a single function from §2 to the product type §3."
+msgstr ""
+
+#. §0: `p : A × B`
+#. §1: `⟨p.1, p.2⟩`
+#: Game/Levels/EqualityWorld/L02_PairedProjections.lean:26
+msgid "A term §0 in a product type is definitionally equal to the pairing of its projections §1."
 msgstr ""
 
 #: Game/Levels/NegationWorld/L05_Absurd.lean:6
@@ -287,8 +391,27 @@ msgid "An interactive theorem prover &mdash; in this case Lean &mdash; helps the
 "Here §11 is an example of a *tactic*, which is built into Lean. You can find this in the tactic library on the upper right."
 msgstr ""
 
+#. §0: `0 : ℕ`
+#. §1: `zero : ℕ `
+#: Game/Levels/NaturalNumbersWorld/L01_Numerals.lean:45
+msgid "An introduction rule for the type of natural numbers defines an element which may be written in Lean §0 or §1."
+msgstr ""
+
+#. §0: `succ : ℕ → ℕ`
+#. §1: `n`
+#. §2: `n + 1`
+#: Game/Levels/NaturalNumbersWorld/L01_Numerals.lean:48
+msgid "An introduction rule for the type of natural numbers defines the *successor function* §0, which sends each natural number §1 to §2. Note,\n"
+"however, that formally speaking, addition is defined in terms of the successor and not the other way around."
+msgstr ""
+
 #: Game.lean:65
 msgid "An introduction to proofs in dependent type theory."
+msgstr ""
+
+#: Game/Levels/AdvancedFunctionWorld/L11_InvertibleImpliesBijective.lean:15
+#: Game/Levels/AdvancedFunctionWorld/L11_InvertibleImpliesBijective.lean:20
+msgid "An invertible function is bijective."
 msgstr ""
 
 #: Game/Levels/DisjunctionWorld/L02_AndImpliesOr.lean:11
@@ -414,6 +537,12 @@ msgstr ""
 msgid "Are function types associative? Why or why not?"
 msgstr ""
 
+#. §0: `12 + 23 = 5 * (4 + 3)`
+#. §1: `rfl`
+#: Game/Levels/NaturalNumbersWorld/L02_NormalForms.lean:17
+msgid "Arithmetic equations involving explicit numerals such as §0 hold by §1."
+msgstr ""
+
 #: Game/Levels/ClassicalWorld/L05_NegatingImplication.lean:39
 msgid "As an extra challenge, can you solve this level by appealing to the law of excluded middle only once? Alternatively, move on to the Boss Level of Classical World."
 msgstr ""
@@ -436,6 +565,20 @@ msgstr ""
 #: Game/Levels/CoproductWorld/L06_Associativity.lean:6
 #: Game/Levels/DisjunctionWorld/L06_Associativity.lean:6
 msgid "Associativity"
+msgstr ""
+
+#. §0: `x`
+#. §1: `cases x`
+#. §2: `x`
+#. §3: `cases`
+#. §4: `h : P ∨ Q`
+#. §5: `cases h`
+#. §6: `P`
+#. §7: `Q`
+#: Game/Levels/CoproductWorld/L04_UniversalProperty.lean:57
+msgid "Assuming §0 is a variable in the local context with an inductive type, §1 splits the main goal, producing one goal for each constructor of the inductive type, in which the target is replaced by a general instance of that constructor. If the type of an element in the local context depends on §2, that element is reverted and reintroduced afterward, so that the case split affects that hypothesis as well. §3 detects unreachable cases and closes them automatically.\n"
+"\n"
+"For example, given an assumption §4, §5 splits the main goal into two goals, one assuming §6 holds and the other assuming §7 holds."
 msgstr ""
 
 #. §0: `«{b}»`
@@ -501,6 +644,13 @@ msgstr ""
 
 #: Game/Levels/ClassicalWorld/L01_ByContradiction.lean:6
 msgid "By Contradiction"
+msgstr ""
+
+#. §0: `a : A`
+#. §1: `b : B`
+#. §2: `⟨a, b⟩ : A × B`
+#: Game/Levels/ProductWorld/L01_Pairing.lean:21
+msgid "By pairing any element §0 with any element §1, there is an element §2."
 msgstr ""
 
 #. §0: `P : Bool → Prop`
@@ -623,6 +773,18 @@ msgstr ""
 
 #: Game/Levels/ConjunctionWorld.lean:13
 msgid "Conjunction World"
+msgstr ""
+
+#. §0: `P ∧ (Q ∨ R)`
+#. §1: `(P ∧ Q) ∨ (P ∧ R)`
+#: Game/Levels/DisjunctionWorld/L07_Distributivity.lean:14
+msgid "Conjunction distributes over disjunction: §0 and §1 are logically equivalent."
+msgstr ""
+
+#. §0: `(P ∧ Q) ∧ R`
+#. §1: `P ∧ (Q ∧ R)`
+#: Game/Levels/ConjunctionWorld/L05_Associativity.lean:22
+msgid "Conjunction is associative: §0 is true if and only if §1 is true."
 msgstr ""
 
 #. §0: `P : A → B → Prop`
@@ -958,6 +1120,37 @@ msgstr ""
 msgid "Define a function §0 by §1. In editor mode, start with §2 then continue with each of the three tactics on three subsequent lines. This way you can see how the goal evolves with each step in the construction."
 msgstr ""
 
+#: Game/Levels/DependentWorld/L01_Types.lean:20
+msgid "Define any dependent family of types indexed by the type of booleans."
+msgstr ""
+
+#. §0: `a : A`
+#. §1: `f : A → B`
+#. §2: `f a : B`
+#: Game/Levels/FunctionWorld/L09_Evaluation.lean:20
+msgid "Define the *evaluation* function that takes §0 and §1 to §2."
+msgstr ""
+
+#: Game/Levels/ProductWorld/L02_FirstProjection.lean:19
+msgid "Define the canonical function projecting from a product type to its first argument."
+msgstr ""
+
+#: Game/Levels/ProductWorld/L03_SecondProjection.lean:16
+msgid "Define the canonical function projecting from a product type to its second argument."
+msgstr ""
+
+#: Game/Levels/FunctionWorld/L08_CompositionRevisited.lean:28
+msgid "Define the composition of two functions as a multivariable function between function types."
+msgstr ""
+
+#: Game/Levels/ProductWorld/L06_Currying.lean:23
+msgid "Define the currying function, converting a function out of a product type into a function of two variables."
+msgstr ""
+
+#: Game/Levels/ProductWorld/L07_Uncurrying.lean:13
+msgid "Define the uncurrying function, converting a function of two variables into a function out of a product type."
+msgstr ""
+
 #: Game/Levels/NaturalNumbersWorld/L06_DefiningAddition.lean:6
 msgid "Defining Addition"
 msgstr ""
@@ -1065,12 +1258,29 @@ msgstr ""
 msgid "Equality World"
 msgstr ""
 
+#. §0: `x = y`
+#. §1: `y = x`
+#: Game/Levels/EqualityWorld/L04_Symmetry.lean:25
+msgid "Equality is symmetric: if §0 then §1."
+msgstr ""
+
+#. §0: `x = y`
+#. §1: `y = z`
+#. §2: `x = z`
+#: Game/Levels/EqualityWorld/L05_Transitivity.lean:15
+msgid "Equality is transitive: if §0 and §1 then §2."
+msgstr ""
+
 #: Game/Levels/EquivalenceWorld.lean:10
 msgid "Equivalence World"
 msgstr ""
 
 #: Game/Levels/FunctionWorld/L09_Evaluation.lean:6
 msgid "Evaluation"
+msgstr ""
+
+#: Game/Levels/NaturalNumbersWorld/L03_Induction.lean:34
+msgid "Every natural number is even or odd."
 msgstr ""
 
 #: Game/Levels/NegationWorld/L01_ExFalso.lean:7
@@ -1085,8 +1295,50 @@ msgstr ""
 msgid "Excluded Middle"
 msgstr ""
 
+#. §0: `1`
+#. §1: `2`
+#. §2: `3`
+#. §3: `4`
+#: Game/Levels/NaturalNumbersWorld/L01_Numerals.lean:27
+msgid "Explicit numerals §0, §1, §2, §3, and so on are defined as repeated successors of the previous numerals."
+msgstr ""
+
 #: Game/Levels/ProductWorld/L02_FirstProjection.lean:6
 msgid "First Projection"
+msgstr ""
+
+#. §0: `P : A → Prop`
+#. §1: `∃ x : A, P x`
+#. §2: `a : A`
+#. §3: `P a`
+#. §4: `∃ x : A, P x`
+#. §5: `⟨a, p_a⟩`
+#. §6: `a : A`
+#. §7: `p_a : P a`
+#. §8: `P a`
+#: Game/Levels/QuantifierWorld/L04_IntroducingExistence.lean:44
+msgid "For a family of propositions §0, §1 is the proposition that asserts that there is some element §2 so that §3 is true. An element of §4 may be thought of as a *dependent pair* §5 where the first component specifies an element §6 while the second component specifies a proof §7 of the corresponding proposition §8."
+msgstr ""
+
+#. §0: `P : A → Prop`
+#. §1: `∀ x : A, P x`
+#. §2: `P a`
+#. §3: `a : A`
+#. §4: `h : ∀ x : A, P x`
+#. §5: `a : A`
+#. §6: `h a`
+#. §7: `P a`
+#: Game/Levels/QuantifierWorld/L01_UniversalTruth.lean:31
+msgid "For a family of propositions §0, §1 is the proposition that asserts that §2 is true for\n"
+"every element §3. Elements §4 can be thought of as *dependent functions* that carry an arbitrary element §5 to a proof §6 of the proposition §7."
+msgstr ""
+
+#. §0: `f : A → B`
+#. §1: `x y : A`
+#. §2: `p : x = y`
+#. §3: `congrArg f p : f x = f y`
+#: Game/Levels/EqualityWorld/L06_ApplyingFunctions.lean:24
+msgid "For a function §0 between types, elements §1, and a proof §2, then §3."
 msgstr ""
 
 #. §0: `f : A → B`
@@ -1100,6 +1352,83 @@ msgstr ""
 #. §0: `x : A ⊕ B`
 #: Game/Levels/QuantifierWorld/L05_InjectedElements.lean:19
 msgid "For a generic §0, how do you know which statement to prove? It may help to consider possible cases."
+msgstr ""
+
+#. §0: `a : A`
+#. §1: `B`
+#. §2: `const a : B → A`
+#. §3: `x : B`
+#. §4: `a : A`
+#: Game/Levels/FunctionWorld/L05_ConstantFunctions.lean:8
+msgid "For a term §0 and a type §1, §2 is the function defined by sending §3 to §4."
+msgstr ""
+
+#. §0: `A`
+#. §1: `a : A`
+#. §2: `a = a`
+#. §3: `rfl : a = a`
+#: Game/Levels/EqualityWorld/L01_Reflexivity.lean:17
+msgid "For a type §0 and element §1, the proposition §2 is true because there is a proof\n"
+"§3 witnessing the reflexivity of equality."
+msgstr ""
+
+#. §0: `A`
+#. §1: `id : A → A`
+#. §2: `a : A`
+#: Game/Levels/FunctionWorld/L01_IdentityFunction.lean:31
+msgid "For a type §0, the identity function §1 is the function defined by sending and arbitrary element §2 to itself."
+msgstr ""
+
+#. §0: `A`
+#. §1: `id : A → A`
+#. §2: `a : A`
+#. §3: `a : A`
+#: Game/Levels/FunctionWorld/L01_IdentityFunction.lean:8
+msgid "For a type §0, §1 is the function defined by sending §2 to §3."
+msgstr ""
+
+#. §0: `m`
+#. §1: `n`
+#. §2: `n + 0 = n`
+#. §3: `m + (succ n) = succ (m + n)`
+#: Game/Levels/NaturalNumbersWorld/L06_DefiningAddition.lean:28
+msgid "For all natural numbers §0 and §1, §2 and §3."
+msgstr ""
+
+#. §0: `n`
+#. §1: `n + 0 = n`
+#. §2: `0 + n = n`
+#: Game/Levels/NaturalNumbersWorld/L07_AddingZero.lean:23
+#: Game/Levels/NaturalNumbersWorld/L08_AddingSuccessors.lean:24
+msgid "For all natural numbers §0, §1 and §2."
+msgstr ""
+
+#. §0: `n`
+#. §1: `Nat.pred_succ n`
+#. §2: `Nat.pred (succ n) = n`
+#: Game/Levels/NaturalNumbersWorld/L04_Recursion.lean:87
+msgid "For all natural numbers §0, §1 proves that §2."
+msgstr ""
+
+#. §0: `m n`
+#. §1: `m + n = n + m`
+#: Game/Levels/NaturalNumbersWorld/L09_CommutingAddition.lean:21
+msgid "For all natural numbers §0, §1."
+msgstr ""
+
+#. §0: `w x y z : A`
+#. §1: `w = x `
+#. §2: `x = y`
+#. §3: `y = z`
+#. §4: `w = z`
+#: Game/Levels/QuantifierWorld/L02_MoreTransitivity.lean:28
+msgid "For all §0 if §1 and §2 and §3 then §4."
+msgstr ""
+
+#. §0: `a : A`
+#. §1: `a = a`
+#: Game/Levels/QuantifierWorld/L01_UniversalTruth.lean:22
+msgid "For all §0, §1 holds."
 msgstr ""
 
 #. §0: `x y : Bool`
@@ -1122,6 +1451,20 @@ msgid "For any booleans §0, §1, capturing the symmetry of disjunction.\n"
 "Note Lean has an alternate notation §2 for §3."
 msgstr ""
 
+#. §0: `a : A`
+#. §1: `a = a`
+#: Game/Levels/EqualityWorld/L01_Reflexivity.lean:23
+msgid "For any element §0, §1 is true by reflexivity."
+msgstr ""
+
+#. §0: `P`
+#. §1: `¬ P`
+#. §2: `P`
+#. §3: `False`
+#: Game/Levels/NegationWorld/L02_Negation.lean:19
+msgid "For any proposition §0, if §1 and §2 are both true, then we obtain a proof of §3."
+msgstr ""
+
 #. §0: `P`
 #. §1: `¬ (P ∧ ¬ P)`
 #. §2: `P`
@@ -1138,6 +1481,237 @@ msgid "For any proposition §0, the following is true:\n"
 "Do you see how this relates to the previous levels?"
 msgstr ""
 
+#. §0: `P`
+#. §1: `False → P`
+#: Game/Levels/NegationWorld/L01_ExFalso.lean:18
+msgid "For any proposition §0, the implication §1 is true."
+msgstr ""
+
+#. §0: `P`
+#. §1: `P`
+#. §2: `P`
+#: Game/Levels/ImplicationWorld/L05_ProvingImplication.lean:16
+msgid "For any proposition §0, §1 implies §2 is true."
+msgstr ""
+
+#. §0: `P`
+#. §1: `¬ P`
+#. §2: `¬ ¬ ¬ P`
+#: Game/Levels/NegationWorld/L10_TripleNegation.lean:19
+msgid "For any proposition §0, §1 is logically equivalent to §2."
+msgstr ""
+
+#. §0: `P`
+#. §1: `Classical.byContradiction : ¬ ¬ P → P`
+#. §2: `P`
+#. §3: `P`
+#: Game/Levels/ClassicalWorld/L01_ByContradiction.lean:43
+msgid "For any proposition §0, §1 proves that if §2 is not false, then §3 is true."
+msgstr ""
+
+#. §0: `P`
+#. §1: `False.elim : False → P`
+#. §2: `False`
+#. §3: `P`
+#: Game/Levels/NegationWorld/L01_ExFalso.lean:29
+msgid "For any proposition §0, §1 proves that §2 implies §3."
+msgstr ""
+
+#. §0: `P`
+#. §1: `Classical.em P : P ∨ ¬ P `
+#. §2: `P`
+#. §3: `¬ P`
+#: Game/Levels/ClassicalWorld/L03_ExcludedMiddle.lean:44
+msgid "For any proposition §0, §1 proves that §2 or §3 is true."
+msgstr ""
+
+#. §0: `P`
+#. §1: `P → ¬ ¬ P`
+#: Game/Levels/NegationWorld/L03_DoubleNegation.lean:13
+#: Game/Levels/NegationWorld/L04_Noncontradiction.lean:19
+msgid "For any proposition §0, §1."
+msgstr ""
+
+#. §0: `P`
+#. §1: `Q`
+#. §2: `P → Q`
+#. §3: `¬ Q → ¬ P`
+#: Game/Levels/NegationWorld/L06_ModusTollens.lean:17
+msgid "For any propositions §0 and §1, if §2 holds then §3 also holds."
+msgstr ""
+
+#. §0: `P`
+#. §1: `Q`
+#. §2: `P`
+#. §3: `Q`
+#. §4: `P ∧ Q`
+#: Game/Levels/NegationWorld/L09_NegatingConjunction.lean:23
+msgid "For any propositions §0 and §1, if §2 is false or §3 is false then §4 is false."
+msgstr ""
+
+#. §0: `P`
+#. §1: `Q`
+#. §2: `P`
+#. §3: `Q`
+#. §4: `P → Q`
+#: Game/Levels/NegationWorld/L07_NegatingImplication.lean:21
+msgid "For any propositions §0 and §1, if §2 is true and §3 is false, then §4 is not true."
+msgstr ""
+
+#. §0: `P`
+#. §1: `Q`
+#. §2: `¬ (P ∨ Q)`
+#. §3: `¬ P ∧ ¬ Q`
+#: Game/Levels/NegationWorld/L08_NegatingDisjunction.lean:23
+msgid "For any propositions §0 and §1, the propositions §2 and §3 are logically equivalent."
+msgstr ""
+
+#. §0: `P`
+#. §1: `Q`
+#. §2: `absurd`
+#. §3: `P → ¬ P → Q`
+#. §4: `p : P`
+#. §5: `np : ¬ P`
+#. §6: `absurd p np`
+#: Game/Levels/NegationWorld/L05_Absurd.lean:32
+msgid "For any propositions §0 and §1, §2 proves that §3. So if §4 and §5,\n"
+"then §6 supplies a proof of any proposition."
+msgstr ""
+
+#. §0: `A`
+#. §1: `x : A`
+#. §2: `y : A`
+#. §3: `x = y`
+#: Game/Levels/QuantifierWorld/L06_MultipleQuantifiers.lean:45
+msgid "For any type §0, for all elements §1, there exists an element §2, so that §3."
+msgstr ""
+
+#. §0: `A`
+#. §1: `f : A → Empty`
+#. §2: `a : A`
+#. §3: `Empty`
+#: Game/Levels/EmptyWorld/L02_ToEmpty.lean:19
+msgid "For any type §0, if there is a function §1 and there is an element §2, then there is an element of the §3 type."
+msgstr ""
+
+#. §0: `A`
+#. §1: `Empty`
+#. §2: `A × Empty`
+#: Game/Levels/EmptyWorld/L05_ProductWithEmpty.lean:25
+#: Game/Levels/EmptyWorld/L06_CoproductWithEmpty.lean:25
+msgid "For any type §0, there are functions in both directions between the types §1 and §2."
+msgstr ""
+
+#. §0: `A`
+#. §1: `Empty → A`
+#: Game/Levels/EmptyWorld/L01_FromEmpty.lean:15
+msgid "For any type §0, there is a function §1 encoding the elimination rule of the empty type."
+msgstr ""
+
+#. §0: `A`
+#. §1: `Empty.elim : Empty → A`
+#: Game/Levels/EmptyWorld/L01_FromEmpty.lean:28
+msgid "For any type §0, there is a function §1 expressing the elimination rule of the empty type."
+msgstr ""
+
+#. §0: `A`
+#. §1: `B`
+#. §2: `a : A`
+#. §3: `const a : B → A`
+#. §4: `x : B`
+#. §5: `a : A`
+#: Game/Levels/FunctionWorld/L05_ConstantFunctions.lean:20
+msgid "For any types §0 and §1 and element §2, there is a constant function §3 that sends any §4 to the element §5."
+msgstr ""
+
+#. §0: `A`
+#. §1: `B`
+#. §2: `f : A → Empty`
+#. §3: `A → B`
+#: Game/Levels/EmptyWorld/L03_ThroughEmpty.lean:17
+msgid "For any types §0 and §1, if there is a function §2 then there is also a function §3."
+msgstr ""
+
+#. §0: `A`
+#. §1: `B`
+#. §2: `A ⊕ B`
+#. §3: `B ⊕ A`
+#: Game/Levels/EquivalenceWorld/L02_CoproductSymmetry.lean:19
+msgid "For any types §0 and §1, the coproduct types §2 and §3 are equivalent."
+msgstr ""
+
+#. §0: `A`
+#. §1: `B`
+#. §2: `A × B`
+#. §3: `B × A`
+#: Game/Levels/EquivalenceWorld/L01_ProductSymmetry.lean:19
+msgid "For any types §0 and §1, the product types §2 and §3 are equivalent."
+msgstr ""
+
+#. §0: `A`
+#. §1: `B`
+#. §2: `A ⊕ B → B ⊕ A`
+#: Game/Levels/CoproductWorld/L05_Symmetry.lean:15
+msgid "For any types §0 and §1, there is a canonical function of type §2."
+msgstr ""
+
+#. §0: `A`
+#. §1: `B`
+#. §2: `(A → B) → (B → Empty) → (A → Empty)`
+#: Game/Levels/EmptyWorld/L04_Composition.lean:25
+msgid "For any types §0 and §1, there is a function §2 defined by composition."
+msgstr ""
+
+#. §0: `A`
+#. §1: `B`
+#. §2: `Prod.fst : A × B → A`
+#. §3: `p : A × B`
+#. §4: `p.1 : A`
+#: Game/Levels/ProductWorld/L02_FirstProjection.lean:28
+msgid "For any types §0 and §1, §2 is the function that sends §3 to its first coordinate §4."
+msgstr ""
+
+#. §0: `A`
+#. §1: `B`
+#. §2: `Prod.snd : A × B → B`
+#. §3: `p : A × B`
+#. §4: `p.2 : B`
+#: Game/Levels/ProductWorld/L03_SecondProjection.lean:27
+msgid "For any types §0 and §1, §2 is the function that sends §3 to its second coordinate §4."
+msgstr ""
+
+#. §0: `A`
+#. §1: `B`
+#. §2: `C`
+#. §3: `f : A → B → C`
+#. §4: `Function.swap f : B → A → C`
+#. §5: `b : B`
+#. §6: `a : A`
+#. §7: `f a b : C`
+#: Game/Levels/FunctionWorld/L07_SwappingInputs.lean:30
+msgid "For any types §0, §1, and §2 and function §3, §4 is the function that carries §5 and §6 to §7."
+msgstr ""
+
+#. §0: `A`
+#. §1: `B`
+#. §2: `C`
+#. §3: `A → B → C`
+#. §4: `B → A → C`
+#: Game/Levels/EquivalenceWorld/L03_SwappingInputs.lean:17
+#: Game/Levels/EquivalenceWorld/L04_CurryingUncurrying.lean:21
+msgid "For any types §0, §1, and §2, the function types §3 and §4 are equivalent."
+msgstr ""
+
+#. §0: `X`
+#. §1: `A`
+#. §2: `B`
+#. §3: `X → A × B`
+#. §4: `(X → A) × (X → B)`
+#: Game/Levels/EquivalenceWorld/L05_ComponentFunctions.lean:19
+#: Game/Levels/EquivalenceWorld/L06_MoreComponentFunctions.lean:19
+msgid "For any types §0, §1, and §2, the types §3 and §4 are equivalent."
+msgstr ""
+
 #. §0: `A`
 #. §1: `B`
 #. §2: `C`
@@ -1150,6 +1724,42 @@ msgstr ""
 msgid "For any types §0, §1, and §2, we have the function §3 defined by exchanging the inputs. This specializes in the case where §4 is the type §5 to define the function we seek here. Indeed, this level can be solved with §6. Does this perspective make this construction feel less strange?"
 msgstr ""
 
+#. §0: `A`
+#. §1: `B`
+#. §2: `C`
+#. §3: `Function.curry : (A × B → C) → (A → B → C)`
+#. §4: `f : A × B → C`
+#. §5: `a : A`
+#. §6: `b : B`
+#. §7: `f ⟨a, b⟩ : C`
+#: Game/Levels/ProductWorld/L06_Currying.lean:38
+msgid "For any types §0, §1, and §2, §3 is the function that sends §4 to the function that sends §5 and §6 to §7."
+msgstr ""
+
+#. §0: `A`
+#. §1: `B`
+#. §2: `C`
+#. §3: `Function.uncurry : (A → B → C) → (A × B → C)`
+#. §4: `f : A → B → C`
+#. §5: `p : A × B`
+#. §6: `f p.1 p.2 : C`
+#: Game/Levels/ProductWorld/L07_Uncurrying.lean:27
+msgid "For any types §0, §1, and §2, §3 is the function that sends §4 to the function that sends §5 to §6."
+msgstr ""
+
+#. §0: `a : A`
+#. §1: `Sum.inl a : A ⊕ B`
+#: Game/Levels/CoproductWorld/L01_LeftInclusion.lean:22
+#: Game/Levels/CoproductWorld/L02_RightInclusion.lean:24
+msgid "For any §0, there is an element §1."
+msgstr ""
+
+#. §0: `b : Bool`
+#. §1: `b = not (not b)`
+#: Game/Levels/BooleanWorld/L02_DoubleNegation.lean:20
+msgid "For any §0, §1."
+msgstr ""
+
 #. §0: `P → Q → R → S → T`
 #. §1: `intro p q r s`
 #. §2: `p : P`
@@ -1160,12 +1770,83 @@ msgstr ""
 msgid "For compound implications &mdash; statements of the form §0 &mdash; you can type §1 to introduce hypotheses §2, §3, §4, and §5 all at once."
 msgstr ""
 
+#. §0: `f : A → B`
+#. §1: `g : B → C`
+#. §2: `g ∘ f`
+#. §3: `f`
+#: Game/Levels/AdvancedFunctionWorld/L07_CancelingInjectivity.lean:12
+#: Game/Levels/AdvancedFunctionWorld/L07_CancelingInjectivity.lean:17
+msgid "For functions §0 and §1 if §2 is injective, then so is §3."
+msgstr ""
+
+#. §0: `f : A → B`
+#. §1: `g : B → C`
+#. §2: `g ∘ f`
+#. §3: `g`
+#: Game/Levels/AdvancedFunctionWorld/L03_CancelingSurjectivity.lean:15
+#: Game/Levels/AdvancedFunctionWorld/L03_CancelingSurjectivity.lean:20
+msgid "For functions §0 and §1 if §2 is surjective, then so is §3."
+msgstr ""
+
+#. §0: `f g : A → B`
+#. §1: `p : f = g`
+#. §2: `a : A`
+#. §3: `congrFun p a : f a = g a`
+#: Game/Levels/EqualityWorld/L07_ApplyingEquality.lean:26
+msgid "For functions §0 between types, a proof §1, and an element §2, then §3."
+msgstr ""
+
 #. §0: `f g : A → B`
 #. §1: `p : f = g`
 #. §2: `a : A`
 #. §3: `congrFun p a : f a = g a`
 #: Game/Levels/EqualityWorld/L07_ApplyingEquality.lean:24
 msgid "For functions §0 between types, a proof §1, and an element §2, then §3. This theorem has been added to the library."
+msgstr ""
+
+#. §0: `f g : A → B`
+#. §1: `∀ x : A, f x = g x`
+#. §2: `f = g`
+#: Game/Levels/AdvancedFunctionWorld/L13_FunctionExtensionality.lean:25
+msgid "For functions §0 if §1 then §2."
+msgstr ""
+
+#. §0: `∃ (x : A), P x`
+#. §1: `use`
+#. §2: `a : A`
+#. §3: `P a`
+#. §4: `∃ (x y : A), P x y`
+#. §5: `use a, a'`
+#. §6: `use`
+#: Game/Levels/QuantifierWorld/L04_IntroducingExistence.lean:36
+msgid "For goals of the form §0 the tactic §1 can be used to provide an element §2 which will satisfy §3. For multiple constructors like §4, you can provide comma-separated values: §5.\n"
+"\n"
+"Note that the version of the §6 tactic for this game is somewhat weaker than the real one in Mathlib, which automatically tries to solve the remaining goal."
+msgstr ""
+
+#. §0: `P`
+#. §1: `Q`
+#. §2: `left`
+#. §3: `P ∨ Q`
+#. §4: `P`
+#. §5: `A`
+#. §6: `B`
+#. §7: `left`
+#. §8: `A ⊕ B`
+#. §9: `A`
+#: Game/Levels/CoproductWorld/L01_LeftInclusion.lean:32
+#: Game/Levels/CoproductWorld/L02_RightInclusion.lean:34
+msgid "For propositions §0 and §1, the §2 tactic converts a goal of §3 to a goal of §4. For types §5 and §6, the §7 tactic converts a goal of §8 into a goal of §9."
+msgstr ""
+
+#. §0: `P`
+#. §1: `Q`
+#. §2: `Or.inl`
+#. §3: `P → (P ∨ Q)`
+#: Game/Levels/DisjunctionWorld/L01_IntroducingOr.lean:35
+#: Game/Levels/DisjunctionWorld/L01_IntroducingOr.lean:38
+#: Game/Levels/DisjunctionWorld/L03_UsingOr.lean:8
+msgid "For propositions §0 and §1, §2 is a proof that §3."
 msgstr ""
 
 #. §0: `P`
@@ -1197,6 +1878,17 @@ msgid "For propositions §0, §1, and §2, the propositions §3 and §4 are not 
 "Explicit parentheses must be used to express statements with any other order of application.\n"
 "\n"
 "Your objective in this level is to prove the transitivity of implication."
+msgstr ""
+
+#. §0: `P`
+#. §1: `Q`
+#. §2: `R`
+#. §3: `And.curry`
+#. §4: `P ∧ Q → R`
+#. §5: `P → Q → R`
+#: Game/Levels/ConjunctionWorld/L06_CompoundImplication.lean:8
+#: Game/Levels/ConjunctionWorld/L07_MoreCompoundImplication.lean:8
+msgid "For propositions §0, §1, and §2, §3 is a proof that §4 implies §5."
 msgstr ""
 
 #. §0: `P`
@@ -1396,8 +2088,128 @@ msgid "For types §0 and §1, the coproduct type §2 has two kinds of elements. 
 "Note that §17 are *different functions* (as long as the type §18 has at least one element) in a way we will be able to make more precise later."
 msgstr ""
 
+#. §0: `A`
+#. §1: `B`
+#. §2: `A → (A → B) → B`
+#. §3: `a : A`
+#. §4: `ev a`
+#. §5: `(A → B) → B`
+#: Game/Levels/FunctionWorld/L09_Evaluation.lean:8
+msgid "For types §0 and §1, the evaluation function has type §2, meaning that for §3, §4 has type §5."
+msgstr ""
+
+#. §0: `A`
+#. §1: `B`
+#. §2: `Prod.swap : A × B → B × A`
+#. §3: `⟨a, b⟩`
+#. §4: `⟨b, a⟩`
+#: Game/Levels/ProductWorld/L04_Symmetry.lean:8
+msgid "For types §0 and §1, the function §2 can be thought of as the function that sends a pair §3 to the pair §4."
+msgstr ""
+
+#. §0: `A`
+#. §1: `B`
+#. §2: `Sum.inl : A → A ⊕ B`
+#. §3: `A`
+#. §4: `A ⊕ B`
+#: Game/Levels/CoproductWorld/L01_LeftInclusion.lean:17
+#: Game/Levels/CoproductWorld/L02_RightInclusion.lean:19
+msgid "For types §0 and §1, the function §2 can be used to include elements of type §3 as elements of the coproduct type §4."
+msgstr ""
+
+#. §0: `A`
+#. §1: `B`
+#. §2: `Sum.swap : A ⊕ B → B ⊕ A`
+#. §3: `Sum.inl a`
+#. §4: `Sum.inr a`
+#. §5: `Sum.inr b`
+#. §6: `Sum.inl b`
+#: Game/Levels/CoproductWorld/L05_Symmetry.lean:31
+msgid "For types §0 and §1, the function §2 is defined to send elements of the form §3 to §4 and elements of the form §5 to §6."
+msgstr ""
+
+#. §0: `A`
+#. §1: `B`
+#. §2: `A ≃ B`
+#. §3: `A`
+#. §4: `B`
+#. §5: `⟨f, g, α, β⟩ : A ≃ B`
+#. §6: `f : A → B`
+#. §7: `g : B → A`
+#. §8: `α : ∀ a : A, g (f a) = a`
+#. §9: `β : ∀ b : B, f (g b) = b`
+#: Game/Levels/EquivalenceWorld/L01_ProductSymmetry.lean:34
+msgid "For types §0 and §1, §2 is the type of equivalences between §3 and §4. Its elements have the form §5 where §6, §7, §8, and §9."
+msgstr ""
+
+#. §0: `A`
+#. §1: `B`
+#. §2: `C`
+#. §3: `comp : (B → C) → (A → B) → (A → C)`
+#. §4: `f : A → B`
+#. §5: `g : B → C`
+#. §6: `comp g f : A → C`
+#. §7: `a : A`
+#. §8: `g (f a) : C`
+#: Game/Levels/FunctionWorld/L08_CompositionRevisited.lean:8
+msgid "For types §0, §1, and §2, the function §3 takes a function §4 and a function §5 to the composite function §6 defined to take §7 to the element §8."
+msgstr ""
+
+#. §0: `A`
+#. §1: `B`
+#. §2: `C`
+#. §3: `(A ⊕ B) ⊕ C`
+#. §4: `A ⊕ (B ⊕ C)`
+#: Game/Levels/CoproductWorld/L06_Associativity.lean:22
+#: Game/Levels/CoproductWorld/L07_Distributivity.lean:22
+msgid "For types §0, §1, and §2, there are canonical functions between the types §3 and §4."
+msgstr ""
+
+#. §0: `X`
+#. §1: `A`
+#. §2: `B`
+#. §3: `Prod.lift : (X → A) × (X → B) → (X → A × B)`
+#. §4: `X → A`
+#. §5: `X → B`
+#. §6: `X → A × B`
+#: Game/Levels/ProductWorld/L09_UniversalProperty.lean:59
+#: Game/Levels/CoproductWorld/L04_UniversalProperty.lean:27
+msgid "For types §0, §1, and §2, §3 combines a pair of functions of types §4 and §5 to define a single function of type §6."
+msgstr ""
+
+#. §0: `X`
+#. §1: `A`
+#. §2: `B`
+#. §3: `Prod.components : (X → A × B) → (X → A) × (X → B)`
+#: Game/Levels/ProductWorld/L08_ComponentFunctions.lean:50
+msgid "For types §0, §1, and §2, §3 decomposes a function into a product type into its component functions."
+msgstr ""
+
+#. §0: `A`
+#. §1: `B`
+#. §2: `C`
+#. §3: `Sum.components : (A ⊕ B → C) → (A → C) × (B → C)`
+#: Game/Levels/CoproductWorld/L03_ComponentFunctions.lean:35
+msgid "For types §0, §1, and §2, §3 decomposes a function out of a coproduct type into its component functions."
+msgstr ""
+
+#. §0: `n : ℕ`
+#. §1: `Nat.add_zero n`
+#. §2: `n + 0 = n`
+#: Game/Levels/NaturalNumbersWorld/L06_DefiningAddition.lean:41
+#: Game/Levels/NaturalNumbersWorld/L06_DefiningAddition.lean:46
+#: Game/Levels/NaturalNumbersWorld/L07_AddingZero.lean:42
+#: Game/Levels/NaturalNumbersWorld/L08_AddingSuccessors.lean:39
+#: Game/Levels/NaturalNumbersWorld/L09_CommutingAddition.lean:34
+msgid "For §0, §1 is the proof that §2."
+msgstr ""
+
 #: Game/Levels/EmptyWorld/L01_FromEmpty.lean:6
 msgid "From Empty"
+msgstr ""
+
+#: Game/Levels/FunctionWorld/L07_SwappingInputs.lean:17
+msgid "From a function of two variables, define another function of two variables, where the inputs are swapped."
 msgstr ""
 
 #: Game/Levels/AdvancedFunctionWorld/L13_FunctionExtensionality.lean:6
@@ -1480,6 +2292,90 @@ msgstr ""
 msgid "Functions"
 msgstr ""
 
+#. §0: `f : A → B`
+#. §1: `x y : A`
+#. §2: `f x = f y`
+#: Game/Levels/EqualityWorld/L06_ApplyingFunctions.lean:17
+msgid "Functions are well-defined: if §0 and §1 are equal, then §2."
+msgstr ""
+
+#. §0: `f g : A → B`
+#. §1: `a : A`
+#. §2: `f a = g a`
+#: Game/Levels/EqualityWorld/L07_ApplyingEquality.lean:19
+msgid "Functions are well-defined: if §0 are equal and §1, then §2."
+msgstr ""
+
+#: Game/Levels/EqualityWorld/L11_BossLevel.lean:34
+msgid "Functions out of product types are well-defined, both regarding equalities between elements and equalities between hypotheses."
+msgstr ""
+
+#. §0: `P : A → Prop`
+#. §1: `∃ x : A, ¬ (P x)`
+#. §2: `¬ (∀ x : A, P x)`
+#: Game/Levels/QuantifierWorld/L09_NegatingUniversality.lean:22
+msgid "Given a family of propositions §0,  §1 implies §2"
+msgstr ""
+
+#. §0: `P : A → Prop`
+#. §1: `∀ x : A, ¬ (P x)`
+#. §2: `¬ (∃ x : A, P x)`
+#: Game/Levels/QuantifierWorld/L08_NegatingExistence.lean:22
+msgid "Given a family of propositions §0,  §1 is logically equivalent to §2"
+msgstr ""
+
+#. §0: `P : A → Prop`
+#. §1: `¬ (∀ x : A, P x)`
+#. §2: `∃ x : A, ¬ (P x)`
+#: Game/Levels/QuantifierWorld/L10_BossLevel.lean:19
+msgid "Given a family of propositions §0, using classical logic, §1 implies §2."
+msgstr ""
+
+#. §0: `P : A → B → Prop`
+#. §1: `∃ z : B, ∀ w : A, P w z`
+#. §2: `∀ x : A, ∃ y : B, P x y`
+#: Game/Levels/QuantifierWorld/L07_CommutingQuantifiers.lean:36
+msgid "Given a family of propositions §0, §1implies §2"
+msgstr ""
+
+#. §0: `((((V → F) → F) → F) → F)`
+#. §1: `(V → F) → F`
+#: Game/Levels/FunctionWorld/L10_BossLevel.lean:17
+msgid "Given a function of type §0 there is a canonically defined function of type §1."
+msgstr ""
+
+#. §0: `f : A → B`
+#. §1: `a : A`
+#. §2: `f a : B`
+#. §3: `f`
+#. §4: `a`
+#: Game/Levels/FunctionWorld/L02_UsingFunctions.lean:18
+#: Game/Levels/FunctionWorld/L03_UsingFunctionsBackwards.lean:18
+msgid "Given a function §0 and an element §1, there is an element §2 obtained by evaluating the function §3 at §4."
+msgstr ""
+
+#. §0: `h : P ∧ Q`
+#. §1: `P`
+#. §2: `Q`
+#. §3: `And.symm h`
+#. §4: `Q ∧ P`
+#: Game/Levels/ConjunctionWorld/L03_Symmetry.lean:8
+msgid "Given a hypothesis §0 for some propositions §1 and §2, §3 is a proof of §4."
+msgstr ""
+
+#. §0: `p : x = y`
+#. §1: `rw [p]`
+#. §2: `x`
+#. §3: `y`
+#. §4: `rw [← p]`
+#. §5: `y`
+#. §6: `x`
+#. §7: `rw`
+#. §8: `rfl`
+#: Game/Levels/EqualityWorld/L04_Symmetry.lean:31
+msgid "Given a hypothesis §0, the tactic §1 will replace each §2 in the goal by §3. Writing §4 will replace the each §5 in the goal by §6. This is a slightly less powerful version than the §7 tactic in Mathlib, which will attempt to close the goal with §8."
+msgstr ""
+
 #. §0: `h : P ∨ Q`
 #. §1: `P`
 #. §2: `Q`
@@ -1525,6 +2421,32 @@ msgid "Given a hypothesis §0, we know that *either* §1 or §2 is true (or poss
 "In this level, use the strategy of arguing by cases to prove that or is symmetric, that is that §25 implies §26."
 msgstr ""
 
+#. §0: `B C : A → Type`
+#. §1: `f : (x : A) → B x → C x`
+#: Game/Levels/DependentWorld/L03_Application.lean:21
+msgid "Given a pair of type families §0 and a fiberwise function §1, then there is a function from sections of the first type family to sections of the second type family."
+msgstr ""
+
+#. §0: `h : ∃ a : A, P a`
+#. §1: `P : A → Prop`
+#. §2: `h.choose : A`
+#. §3: `h.choose_spec`
+#. §4: `P (h.choose)`
+#: Game/Levels/AdvancedFunctionWorld/L12_BijectiveImpliesInvertible.lean:58
+msgid "Given a proof §0 for some §1, the axiom of choice selects an element\n"
+"§2. The theorem §3 then proves the proposition §4."
+msgstr ""
+
+#. §0: `h : ∃ a : A, P a`
+#. §1: `P : A → Prop`
+#. §2: `h.choose_spec`
+#. §3: `h.choose : A`
+#. §4: `P (h.choose)`
+#: Game/Levels/AdvancedFunctionWorld/L12_BijectiveImpliesInvertible.lean:64
+msgid "Given a proof §0 for some §1, §2 gives a proof that the\n"
+"element §3 satisfies §4."
+msgstr ""
+
 #. §0: `P`
 #. §1: `P`
 #. §2: `¬ P`
@@ -1556,6 +2478,15 @@ msgid "Given a term §0 and any type §1, there is a function of type §2 which 
 "This means that for any input §4 the output is always the element §5.\n"
 "\n"
 "Can you figure out how to define this function?"
+msgstr ""
+
+#. §0: `a : A`
+#. §1: `f : A → B → C`
+#. §2: `B → C`
+#. §3: `f`
+#. §4: `a`
+#: Game/Levels/FunctionWorld/L06_MultivariableFunctions.lean:30
+msgid "Given an element §0 and a function of two variables §1, define a function from §2 by evaluating the first variable of §3 at the element §4."
 msgstr ""
 
 #. §0: `A`
@@ -1613,6 +2544,35 @@ msgid "Given any types §0 and §1 we have studied\n"
 "Collectively, these rules characterize coproduct types and can be used to establish their properties, which we will explore in the levels that follow."
 msgstr ""
 
+#. §0: `x y : A`
+#. §1: `p : x = y`
+#. §2: `Eq.symm p`
+#. §3: `p.symm`
+#. §4: `y = x`
+#: Game/Levels/EqualityWorld/L04_Symmetry.lean:38
+msgid "Given elements §0 and a proof §1, §2 or §3 are two names for the corresponding proof §4."
+msgstr ""
+
+#. §0: `x y z : A`
+#. §1: `p : x = y`
+#. §2: `q : y = z`
+#. §3: `Eq.trans p q`
+#. §4: `p.trans q`
+#. §5: `x = z`
+#: Game/Levels/EqualityWorld/L05_Transitivity.lean:22
+msgid "Given elements §0 and proofs §1 and §2, §3 or §4 are two names for the corresponding proof §5."
+msgstr ""
+
+#. §0: `B × D → M`
+#. §1: `E → Y × N`
+#. §2: `A → M → X`
+#. §3: `C → N → Z`
+#. §4: `A × B × C × D × E`
+#. §5: `X × Y × Z`
+#: Game/Levels/ProductWorld/L10_BossLevel.lean:18
+msgid "Given functions of types §0, §1, §2, and §3, there is a function from the product type §4 to the product type §5."
+msgstr ""
+
 #. §0: `f : A → B`
 #. §1: `g : B → C`
 #. §2: `A`
@@ -1641,6 +2601,25 @@ msgid "Given functions §0 and §1 there is a *composite function* from §2 to �
 "To delete a proof (or proof attempt) and start over, you might find it helpful to click on the button labelled §9 in the upper right hand corner to enter §10. Then delete all the lines of your first proof (or proof attempt). Clicking on §11 takes you back to §12.\n"
 "\n"
 "You can also delete a proof attempt line by line in §13 using the §14 button to the right of that line."
+msgstr ""
+
+#. §0: `g : B → C`
+#. §1: `f : A → B`
+#. §2: `g ∘ f : A → C`
+#. §3: `x : A`
+#. §4: `g (f x)`
+#: Game/Levels/FunctionWorld/L04_ComposingFunctions.lean:21
+msgid "Given functions §0 and §1, define the composite function §2 that sends §3 to §4."
+msgstr ""
+
+#. §0: `f : A → B`
+#. §1: `g : B → C`
+#. §2: `g ∘ f : A → C`
+#. §3: `x : A`
+#. §4: `g (f x)`
+#. §5: `Function.comp : (B → C) → (A → B) → (A → C)`
+#: Game/Levels/FunctionWorld/L04_ComposingFunctions.lean:35
+msgid "Given functions §0 and §1, the *composite function* §2 is defined to send §3 to the element §4. *Composition* itself defines a function §5 between function types."
 msgstr ""
 
 #. §0: `A`
@@ -1918,11 +2897,32 @@ msgstr ""
 msgid "Identity Function"
 msgstr ""
 
+#. §0: `P`
+#. §1: `exfalso`
+#. §2: `False.elim : False → P`
+#. §3: `False`
+#: Game/Levels/NegationWorld/L05_Absurd.lean:40
+msgid "If the goal is to prove a proposition §0, then the tactic §1 applies the implication §2 to reduce to the goal of proving §3."
+msgstr ""
+
 #. §0: `S`
 #. §1: `s : S`
 #. §2: `exact s`
 #: Game/Levels/ImplicationWorld/L04_ComposingImplication.lean:37
 msgid "If the goal is to prove §0 and we have a hypothesis §1, the tactic §2 supplies the required proof."
+msgstr ""
+
+#. §0: `P`
+#. §1: `P`
+#: Game/Levels/ImplicationWorld/L01_ByAssumption.lean:21
+msgid "If the proposition §0 is true, then §1 is true."
+msgstr ""
+
+#. §0: `e : E`
+#. §1: `E`
+#. §2: `exact e`
+#: Game/Levels/TypeWorld/L03_ExactElements.lean:29
+msgid "If there is an assumption §0 and the goal has type §1, then §2 closes the goal."
 msgstr ""
 
 #: Game/Levels/ProductWorld/L08_ComponentFunctions.lean:32
@@ -1985,6 +2985,53 @@ msgstr ""
 msgid "If your answer does not use the functions §0 and §1, you might have fun trying to solve this level again using them in appropriate places."
 msgstr ""
 
+#. §0: `T ∨ U → V ∧ Y`
+#. §1: `Q → P → T`
+#. §2: `Y → Q → W`
+#. §3: `(V ∧ W) ∨ (X ∧ Y) → Z`
+#. §4: `(R → S → U) ∧ (V → R → X)`
+#. §5: `P ∧ (Q ∨ R) ∧ S`
+#. §6: `Z`
+#: Game/Levels/DisjunctionWorld/L09_BossLevel.lean:15
+msgid "If §0 and §1 and §2 and\n"
+"§3 and §4 then  §5 implies §6."
+msgstr ""
+
+#. §0: `f : A → B`
+#. §1: `g : B → C`
+#. §2: `g ∘ f : A → C`
+#: Game/Levels/AdvancedFunctionWorld/L06_ComposingInjectivity.lean:12
+#: Game/Levels/AdvancedFunctionWorld/L06_ComposingInjectivity.lean:17
+msgid "If §0 and §1 are both injective functions, then §2 is also injective."
+msgstr ""
+
+#. §0: `f : A → B`
+#. §1: `g : B → C`
+#. §2: `g ∘ f : A → C`
+#: Game/Levels/AdvancedFunctionWorld/L04_ComposingSurjectivity.lean:13
+#: Game/Levels/AdvancedFunctionWorld/L04_ComposingSurjectivity.lean:18
+msgid "If §0 and §1 are both surjective then §2 is also surjective."
+msgstr ""
+
+#. §0: `a : A`
+#. §1: `b : B`
+#. §2: `⟨a, b⟩ : A × B`
+#. §3: `a : A`
+#. §4: `b : B`
+#: Game/Levels/EqualityWorld/L03_ProjectedPairs.lean:15
+#: Game/Levels/QuantifierWorld/L05_InjectedElements.lean:17
+msgid "If §0 and §1 then the projections of §2 are definitionally equal to §3 and §4, respectively."
+msgstr ""
+
+#. §0: `f : A → A → B`
+#. §1: `A`
+#. §2: `A → B`
+#. §3: `B`
+#: Game/Levels/AdvancedFunctionWorld/L16_BossLevel.lean:17
+#: Game/Levels/AdvancedFunctionWorld/L16_BossLevel.lean:22
+msgid "If §0 is surjective as a function from §1 to §2, then any endomorphism of §3 has a fixed point."
+msgstr ""
+
 #. §0: `g : B → A`
 #. §1: `g (f «{x}») = «{x}»`
 #. §2: `«{x}» : A`
@@ -2005,6 +3052,35 @@ msgstr ""
 msgid "If §0 is the name of the inverse function you defined using the axiom of choice, you are now meant to show that §1 for an arbitrary element §2. This element §3 was chosen using the surjectivity hypothesis so that when you apply §4 you get the element §5 back. Type §6 to apply the other half of the surjectivity hypothesis at the element §7."
 msgstr ""
 
+#. §0: `P`
+#. §1: `P → Q`
+#. §2: `Q`
+#: Game/Levels/ImplicationWorld/L02_ModusPonens.lean:15
+#: Game/Levels/ImplicationWorld/L03_ApplyingImplication.lean:25
+#: Game/Levels/ConjunctionWorld/L01_IntroducingAnd.lean:16
+msgid "If §0 is true and §1 is true, then §2 is true."
+msgstr ""
+
+#. §0: `P ∧ Q`
+#. §1: `P ∧ Q`
+#: Game/Levels/ConjunctionWorld/L02_UsingAnd.lean:12
+msgid "If §0 is true then §1 is true."
+msgstr ""
+
+#. §0: `P`
+#. §1: `Q`
+#. §2: `Q → P`
+#: Game/Levels/ImplicationWorld/L06_ProvingImpliedAssumption.lean:14
+msgid "If §0 is true, then for any proposition §1, §2 is always true."
+msgstr ""
+
+#. §0: `P`
+#. §1: `P → Q`
+#. §2: `Q`
+#: Game/Levels/ImplicationWorld/L09_ModusPonensAgain.lean:14
+msgid "If §0 is true, then if §1 is true, then §2 is true."
+msgstr ""
+
 #. §0: `P ∧ Q`
 #. §1: `Q ∧ P`
 #. §2: `P ∧ Q`
@@ -2020,6 +3096,54 @@ msgid "If §0 is true, then §1 is too.\n"
 "In a compound proposition such as §6, formed by iteratively applying logical connectives, the outermost logical connective (the one applied last in forming the proposition) often determines the overall proof strategy.\n"
 "\n"
 "Can you prove this?"
+msgstr ""
+
+#. §0: `P → Q`
+#. §1: `P → Q`
+#: Game/Levels/ImplicationWorld/L07_ProvingAssumedImplication.lean:15
+msgid "If §0 is true, then §1 is true."
+msgstr ""
+
+#. §0: `P`
+#. §1: `P → Q`
+#. §2: `Q → R`
+#. §3: `R`
+#: Game/Levels/ImplicationWorld/L04_ComposingImplication.lean:31
+msgid "If §0 is true, §1 is true, and §2 is true, then §3 is true."
+msgstr ""
+
+#. §0: `P → Q`
+#. §1: `Q → R`
+#. §2: `P → R`
+#: Game/Levels/ImplicationWorld/L08_Transitivity.lean:20
+msgid "If §0, then if §1, then §2."
+msgstr ""
+
+#. §0: `P`
+#. §1: `R → S ∧ T`
+#. §2: `U → P → R`
+#. §3: `(U → Y) → Z`
+#. §4: `W ∧ T ∧ V → X ∧ Y`
+#. §5: `S → V ∧ W`
+#. §6: `Z`
+#: Game/Levels/ConjunctionWorld/L10_BossLevel.lean:17
+msgid "If §0, §1, §2, §3, §4, and §5 are true, then §6 is true."
+msgstr ""
+
+#. §0: `S → X`
+#. §1: `T → W`
+#. §2: `R → Y`
+#. §3: `W → Q`
+#. §4: `U → S`
+#. §5: `Y → T`
+#. §6: `X → V`
+#. §7: `Q → U`
+#. §8: `V → Z`
+#. §9: `P → R`
+#. §10: `P`
+#. §11: `Z`
+#: Game/Levels/ImplicationWorld/L10_BossLevel.lean:16
+msgid "If §0, §1, §2, §3, §4, §5, §6, §7, §8 and §9 are true then §10 implies §11."
 msgstr ""
 
 #: Game/Levels/ImplicationWorld.lean:13
@@ -2244,6 +3368,45 @@ msgid "In Quantifier World, we studied familes of propositions §0 &mdash; also 
 "An element §19 of the dependent pair type associated to a type family §20 is called a *dependent pair*. The introduction and elimination rules for dependent pair types are analogous to those for ordinary product types and for the existential quantifier. In particular, a dependent pair §21 projects to define an element §22 and an element §23.\n"
 "\n"
 "Because of these analogies, you won't need any new tactics or syntax to solve the puzzles in this level. Let's begin!"
+msgstr ""
+
+#. §0: `P`
+#. §1: `¬ ¬ P`
+#. §2: `P`
+#: Game/Levels/ClassicalWorld/L01_ByContradiction.lean:31
+msgid "In classical logic, for any proposition §0, §1 implies §2."
+msgstr ""
+
+#. §0: `P`
+#. §1: `P`
+#. §2: `¬ P`
+#: Game/Levels/ClassicalWorld/L06_BossLevel.lean:32
+msgid "In classical logic, for any proposition §0, §1 is true or §2 is true."
+msgstr ""
+
+#. §0: `P`
+#. §1: `Q`
+#. §2: `¬ (P → Q)`
+#. §3: `P ∧ ¬ Q`
+#: Game/Levels/ClassicalWorld/L05_NegatingImplication.lean:21
+msgid "In classical logic, for any propositions §0 and §1, §2 implies §3."
+msgstr ""
+
+#. §0: `P`
+#. §1: `Q`
+#. §2: `P ∧ Q`
+#. §3: `P ∧ ¬ Q`
+#. §4: `¬ P ∧ Q`
+#. §5: `¬ P and ¬ Q`
+#: Game/Levels/ClassicalWorld/L03_ExcludedMiddle.lean:25
+msgid "In classical logic, for any propositions §0 and §1, §2 is true or §3 is true or §4 is true or §5 is true."
+msgstr ""
+
+#. §0: `¬ Q → ¬ P`
+#. §1: `P → Q`
+#: Game/Levels/ClassicalWorld/L02_Contrapositive.lean:22
+#: Game/Levels/ClassicalWorld/L04_NegatingConjunction.lean:24
+msgid "In classical logic, §0 implies §1."
 msgstr ""
 
 #. §0: `Prop`
@@ -2900,6 +4063,13 @@ msgstr ""
 
 #: Game/Levels/AdvancedFunctionWorld/L15_Isomorphism.lean:6
 msgid "Isomorphism"
+msgstr ""
+
+#. §0: `Q`
+#. §1: `P`
+#. §2: `¬ P`
+#: Game/Levels/NegationWorld/L05_Absurd.lean:21
+msgid "It is possible to prove any proposition §0 from the hypothesis that both §1 and §2 are true."
 msgstr ""
 
 #. §0: `«{m}»`
@@ -3834,6 +5004,12 @@ msgstr ""
 msgid "One of several options is to start the proof with §0, specializing a general result from Advanced Function World to this particular case. You are now ready for the Boss Level."
 msgstr ""
 
+#. §0: `(P ∨ Q) ∨ R`
+#. §1: `P ∨ (Q ∨ R)`
+#: Game/Levels/DisjunctionWorld/L06_Associativity.lean:21
+msgid "Or is associative: §0 is true if and only if §1 is true."
+msgstr ""
+
 #: Game/Levels/EqualityWorld/L02_PairedProjections.lean:6
 msgid "Paired Projections"
 msgstr ""
@@ -3860,6 +5036,21 @@ msgstr ""
 
 #: Game/Levels/ProductWorld.lean:13
 msgid "Product World"
+msgstr ""
+
+#. §0: `A`
+#. §1: `B`
+#. §2: `C`
+#. §3: `(A × B) × C`
+#. §4: `A × (B × C)`
+#: Game/Levels/ProductWorld/L05_Associativity.lean:28
+msgid "Product types are associative: for types §0, §1, and §2, there are canonical functions in each direction between the types §3 and §4."
+msgstr ""
+
+#. §0: `A × B`
+#. §1: `B × A`
+#: Game/Levels/ProductWorld/L04_Symmetry.lean:24
+msgid "Product types are symmetric: an element of type §0 has a corresponding element of type §1 with components swapped."
 msgstr ""
 
 #: Game/Levels/EqualityWorld/L03_ProjectedPairs.lean:6
@@ -4620,6 +5811,14 @@ msgid "Suppose that §0 are functions. What does it mean for these functions to 
 "Function extensionality is an instance of a general §14 tactic that can be used to prove equality in many types."
 msgstr ""
 
+#. §0: `P : A → Prop`
+#. §1: `x : A`
+#. §2: `a : A`
+#. §3: `P a`
+#: Game/Levels/QuantifierWorld/L03_UniversalElimination.lean:24
+msgid "Suppose the predicate §0 holds for all §1. Then for any particular element §2, §3 is true."
+msgstr ""
+
 #. §0: `f g : A → B`
 #. §1: `f = g`
 #. §2: `f`
@@ -4902,6 +6101,10 @@ msgid "The Boss Level of Negation World previews the next world by studying the 
 "Have fun!"
 msgstr ""
 
+#: Game/Levels/BooleanWorld/L07_DeMorgan.lean:27
+msgid "The DeMorgan equalities relate the operations of conjunction, disjunction, and negation on booleans."
+msgstr ""
+
 #. §0: `not (and x y) = or (not x) (not y)`
 #. §1: `not (or x y) = and (not x) (not y)`
 #. §2: `x y : Bool`
@@ -4964,11 +6167,40 @@ msgid "The addition function §0 is defined by the equations\n"
 "Good luck."
 msgstr ""
 
+#. §0: `ℕ → ℕ → ℕ`
+#. §1: `Nat.add m n`
+#. §2: `m + n`
+#. §3: `add_zero m : m + 0 = m`
+#. §4: `add_succ m n : m + succ n = succ (m + n)`
+#. §5: `add_assoc a b c : (a + b) + c = a + (b + c)`
+#: Game/Levels/NaturalNumbersWorld/L06_DefiningAddition.lean:53
+msgid "The binary addition function §0 is called §1, with notation §2. This is the usual sum of natural numbers, defined via the following two hypotheses:\n"
+"\n"
+"§3\n"
+"\n"
+"§4\n"
+"\n"
+"Other theorems about naturals, such as §5, are proved by induction using these two basic theorems.\""
+msgstr ""
+
 #. §0: `Classical.em P : P ∨ ¬ P`
 #. §1: `em _`
 #. §2: `_`
 #: Game/Levels/ClassicalWorld/L03_ExcludedMiddle.lean:42
 msgid "The classical tautology §0 has been added to your library of theorems and can be referred to by the name §1, with the desired proposition replacing the §2, whenever classical reasoning is open."
+msgstr ""
+
+#. §0: `not : Bool → Bool`
+#: Game/Levels/AdvancedFunctionWorld/L14_DoubleNegation.lean:15
+#: Game/Levels/AdvancedFunctionWorld/L14_DoubleNegation.lean:20
+msgid "The composite of the function §0 with itself equals the identity function"
+msgstr ""
+
+#. §0: `succ : ℕ → ℕ`
+#. §1: `pred : ℕ → ℕ`
+#: Game/Levels/NaturalNumbersWorld/L05_PredecessorOfSuccessor.lean:22
+#: Game/Levels/NaturalNumbersWorld/L05_PredecessorOfSuccessor.lean:27
+msgid "The composite of §0 followed by §1 is the identity function."
 msgstr ""
 
 #. §0: `A`
@@ -5023,6 +6255,23 @@ msgid "The coproduct type, like the product type, is *symmetric*, and in particu
 "Then use the introduction rules for coproduct types and the associated tactics §4 and §5 to map into the type §6."
 msgstr ""
 
+#. §0: `(x : A) × B x`
+#: Game/Levels/DependentWorld/L04_Pairs.lean:28
+msgid "The dependent pair type §0 has a pair of projection functions, sending a dependent pair to its first and second components respectively."
+msgstr ""
+
+#. §0: `Type`
+#: Game/Levels/TypeWorld/L06_TypeOfTypes.lean:23
+#: Game/Levels/TypeWorld/L07_BossLevel.lean:20
+msgid "The elements of the type §0 of types are types at the lowest universe level."
+msgstr ""
+
+#. §0: `false : Bool`
+#. §1: `true : Bool`
+#: Game/Levels/BooleanWorld/L08_NotEqual.lean:28
+msgid "The elements §0 and §1 are not equal."
+msgstr ""
+
 #. §0: `A × B → A`
 #. §1: `A × B → B`
 #. §2: `p : A × B`
@@ -5067,8 +6316,28 @@ msgid "The elimination rules for product types tell us which elements can be con
 "Your task in this level is to define the first projection function."
 msgstr ""
 
+#. §0: `x y : Empty`
+#. §1: `x = y`
+#: Game/Levels/EqualityWorld/L09_EmptyProposition.lean:13
+msgid "The empty type is a proposition: for §0, §1."
+msgstr ""
+
 #: Game/Levels/EmptyWorld/L07_BossLevel.lean:31
 msgid "The empty type is a weird type, so what was the point of this world? The hope is that your experience defining functions involving the empty type will prepare you to think about what it means to prove that a proposition is false in Negation World. Go there next."
+msgstr ""
+
+#. §0: `Empty`
+#. §1: `Empty.elim : Empty → A`
+#. §2: `A`
+#: Game/Levels/EmptyWorld/L01_FromEmpty.lean:25
+msgid "The empty type §0 has no introduction rules. It is an inductive type, meaning that it is in some sense *freely generated* by the elements provided by its introduction rules. In this case, this means that the elimination rule provides a canonical function §1 valued in any type §2."
+msgstr ""
+
+#. §0: `x y : A`
+#. §1: `p q : x = y`
+#. §2: `p = q`
+#: Game/Levels/EqualityWorld/L10_EqualityProposition.lean:15
+msgid "The equality type is a proposition: for §0 if §1 then §2"
 msgstr ""
 
 #. §0: `Unit ⊕ Unit`
@@ -5086,6 +6355,10 @@ msgstr ""
 msgid "The evaluation function has type §0 and is defined by the formula §1. By swapping variables, we can also think of evaluation as defining a function §2 where this latter function is defined by §3."
 msgstr ""
 
+#: Game/Levels/BooleanWorld/L09_BossLevel.lean:26
+msgid "The following expression in conjunctive normal form is satisfiable."
+msgstr ""
+
 #. §0: `fun x ↦ a`
 #. §1: `x : B`
 #. §2: `a : A`
@@ -5093,6 +6366,62 @@ msgstr ""
 #. §4: `exact fun _ ↦ a`
 #: Game/Levels/FunctionWorld/L05_ConstantFunctions.lean:24
 msgid "The formula for the constant function is §0. In other words, given any input §1, the output is always the specified term §2. Since the formula for the output does not depend on the input term, this can also be written as §3, so try solving this level with §4"
+msgstr ""
+
+#. §0: `and : Bool → Bool → Bool`
+#: Game/Levels/BooleanWorld/L03_Conjunction.lean:37
+msgid "The function §0 captures the logical operation of conjunction."
+msgstr ""
+
+#. §0: `or : Bool → Bool → Bool`
+#: Game/Levels/BooleanWorld/L05_Disjunction.lean:38
+msgid "The function §0 captures the logical operation of disjunction."
+msgstr ""
+
+#. §0: `f : A → B`
+#. §1: `f`
+#: Game/Levels/AdvancedFunctionWorld/L15_Isomorphism.lean:23
+#: Game/Levels/AdvancedFunctionWorld/L15_Isomorphism.lean:28
+msgid "The function §0 is an isomorphism if and only if §1 is invertible."
+msgstr ""
+
+#. §0: `not : Bool → Bool`
+#: Game/Levels/AdvancedFunctionWorld/L08_Bijectivity.lean:21
+#: Game/Levels/AdvancedFunctionWorld/L08_Bijectivity.lean:26
+msgid "The function §0 is bijective."
+msgstr ""
+
+#. §0: `Nat.pred : ℕ → ℕ`
+#. §1: `0`
+#. §2: `0`
+#. §3: `succ n`
+#. §4: `n`
+#: Game/Levels/NaturalNumbersWorld/L04_Recursion.lean:80
+msgid "The function §0 is defined by recursion to send §1 to §2 and §3 to §4."
+msgstr ""
+
+#. §0: `not : Bool → Bool`
+#: Game/Levels/AdvancedFunctionWorld/L05_Injectivity.lean:21
+#: Game/Levels/AdvancedFunctionWorld/L05_Injectivity.lean:26
+msgid "The function §0 is injective."
+msgstr ""
+
+#. §0: `not : Bool → Bool`
+#: Game/Levels/AdvancedFunctionWorld/L09_Invertibility.lean:21
+#: Game/Levels/AdvancedFunctionWorld/L09_Invertibility.lean:26
+msgid "The function §0 is invertible."
+msgstr ""
+
+#. §0: `not : Bool → Bool`
+#: Game/Levels/AdvancedFunctionWorld/L02_Surjectivity.lean:20
+#: Game/Levels/AdvancedFunctionWorld/L02_Surjectivity.lean:25
+msgid "The function §0 is surjective."
+msgstr ""
+
+#. §0: `and : Bool → Bool → Bool`
+#: Game/Levels/BooleanWorld/L04_ConjunctionSymmetry.lean:13
+#: Game/Levels/BooleanWorld/L06_DisjunctionSymmetry.lean:13
+msgid "The function §0 is symmetric."
 msgstr ""
 
 #. §0: `Sum.inl : A → A ⊕ B`
@@ -5299,6 +6628,17 @@ msgid "The introduction rule for product types tells us that elements of a produ
 "When the goal is a product type §13, typing §14 will produce two goals, the first of which has type §15 and the second of which has type §16."
 msgstr ""
 
+#: Game/Levels/AdvancedFunctionWorld/L10_InverseInvertibility.lean:14
+msgid "The inverse of an invertible function is invertible."
+msgstr ""
+
+#. §0: `P`
+#. §1: `P ∨ ¬ P`
+#. §2: `¬ ¬ P → P`
+#: Game/Levels/NegationWorld/L11_BossLevel.lean:25
+msgid "The law of excluded middle implies double negation elimination: for any proposition §0, §1 implies §2."
+msgstr ""
+
 #: Game/Levels/ImplicationWorld/L07_ProvingAssumedImplication.lean:25
 msgid "The lesson of this level is to pay attention to the big picture, namely what exactly you are being asked to prove under what hypotheses."
 msgstr ""
@@ -5387,6 +6727,16 @@ msgid "The logical connective of *disjunction*, denoted by §0, is the mathemati
 "In particular, we will use similar notations and the same tactics introduced in Coproduct World."
 msgstr ""
 
+#. §0: `not : Bool → Bool`
+#. §1: `false`
+#. §2: `true`
+#. §3: `true`
+#. §4: `false`
+#: Game/Levels/BooleanWorld/L01_Negation.lean:29
+#: Game/Levels/BooleanWorld/L01_Negation.lean:47
+msgid "The negation function §0 sends the boolean §1 to §2 and §3 to §4."
+msgstr ""
+
 #: Game/Levels/QuantifierWorld/L04_IntroducingExistence.lean:34
 msgid "The next level will give more practice with the existential quantifier."
 msgstr ""
@@ -5409,6 +6759,11 @@ msgstr ""
 
 #: Game/Levels/EqualityWorld/L03_ProjectedPairs.lean:17
 msgid "The overall objective here is to prove a conjunction. Which tactic can help break this up into simpler statements?"
+msgstr ""
+
+#. §0: `(A : Type) → A → A`
+#: Game/Levels/DependentWorld/L02_Functions.lean:20
+msgid "The polymorphic identity function has type §0."
 msgstr ""
 
 #. §0: `Unit`
@@ -5473,6 +6828,13 @@ msgstr ""
 msgid "The proposition §0 and the type §1 are now in your library of definitions."
 msgstr ""
 
+#. §0: `True`
+#. §1: `⟨⟩ : True`
+#. §2: `\\<>`
+#: Game/Levels/TypeWorld/L05_TypeOfPropositions.lean:28
+msgid "The proposition §0 has a canonical element §1, which may be typed using §2."
+msgstr ""
+
 #. §0: `False`
 #. §1: `P`
 #. §2: `False → P`
@@ -5487,6 +6849,11 @@ msgid "The proposition §0 has no elements &mdash; there are no proofs of &ldquo
 "The task in this level is to prove this.\n"
 "\n"
 "The proposition §3 is really just another name for the empty type §4, so the constructions explored in Empty World can be used analogously to prove propositions involving §5."
+msgstr ""
+
+#. §0: `False`
+#: Game/Levels/BooleanWorld/L08_NotEqual.lean:48
+msgid "The proposition §0 has no elements."
 msgstr ""
 
 #. §0: `P ∧ Q`
@@ -5571,6 +6938,11 @@ msgid "The statements of many mathematical propositions require the use of *vari
 "In this world, we will learn how to prove propositions and use hypotheses involving the *universal quantifier* §28 and *existential quantifier* §29."
 msgstr ""
 
+#: Game/Levels/NaturalNumbersWorld/L10_SuccessorInjectivity.lean:18
+#: Game/Levels/NaturalNumbersWorld/L10_SuccessorInjectivity.lean:23
+msgid "The successor function is injective."
+msgstr ""
+
 #. §0: `f : A → B`
 #. §1: `a : A`
 #. §2: `f a`
@@ -5578,6 +6950,25 @@ msgstr ""
 #. §4: `B`
 #: Game/Levels/FunctionWorld/L02_UsingFunctions.lean:20
 msgid "The syntax for the application of the function §0 to an element §1 is just §2. So to solve this level, type §3 to obtain an element of type §4."
+msgstr ""
+
+#. §0: `match`
+#. §1: `b : Bool`
+#. §2: `match b with | false => ? | true => ?`
+#. §3: `b`
+#. §4: `b`
+#. §5: `?`
+#. §6: `x y : Bool`
+#. §7: `match x y with | false, false => ? | false, true => ? | true, false => ? | true, true => ?`
+#: Game/Levels/BooleanWorld/L01_Negation.lean:58
+msgid "The tactic §0 can be used to define a function by cases. For example, in the context of an\n"
+"element §1, §2 splits the construction into the case where §3 is false followed by the case where §4 is true. Here both §5 should be replaced by the appropriate sequence of tactics for each case, using semicolons if more than one tactic is needed. In the context of §6,\n"
+"§7 splits into the four possible cases."
+msgstr ""
+
+#. §0: `rfl`
+#: Game/Levels/EqualityWorld/L01_Reflexivity.lean:27
+msgid "The tactic §0 tries to solve a goal whose type is an equality where the left hand side and right hand side are equal by definition."
 msgstr ""
 
 #. §0: `left`
@@ -5624,6 +7015,23 @@ msgstr ""
 msgid "The theorems §0 and §1 are now in your library for later use."
 msgstr ""
 
+#. §0: `ℕ`
+#. §1: `0: ℕ`
+#. §2: `succ : ℕ → ℕ`
+#: Game/Levels/NaturalNumbersWorld/L01_Numerals.lean:42
+msgid "The type of natural numbers is denoted §0. It is an inductive type freely generated by §1 and the function §2 taking each natural number to its successor."
+msgstr ""
+
+#. §0: `Prop`
+#. §1: `True`
+#: Game/Levels/TypeWorld/L05_TypeOfPropositions.lean:19
+msgid "The type of propositions §0 contains propositions like §1."
+msgstr ""
+
+#: Game/Levels/DependentWorld/L06_BossLevel.lean:38
+msgid "The type theoretic axiom of choice characterizes dependent functions into a dependent pair type."
+msgstr ""
+
 #. §0: `Empty`
 #. §1: `Empty`
 #. §2: `A`
@@ -5636,13 +7044,66 @@ msgid "The type §0 has no elements &mdash; or, more precisely, the type §1 has
 "The task in this level is to define it."
 msgstr ""
 
+#. §0: `Bool`
+#. §1: `false`
+#. §2: `true`
+#: Game/Levels/BooleanWorld/L01_Negation.lean:44
+msgid "The type §0 is the type of booleans. It contains two elements, denoted §1 and §2."
+msgstr ""
+
+#. §0: `Prop`
+#: Game/Levels/TypeWorld/L05_TypeOfPropositions.lean:25
+msgid "The type §0 is the type of propositions."
+msgstr ""
+
+#. §0: `Type`
+#: Game/Levels/TypeWorld/L06_TypeOfTypes.lean:30
+msgid "The type §0 is the type of types at the smallest universe level."
+msgstr ""
+
+#. §0: `Unit ⊕ Unit`
+#. §1: `Bool`
+#: Game/Levels/EquivalenceWorld/L07_BossLevel.lean:20
+msgid "The types §0 and §1 are equivalent."
+msgstr ""
+
 #. §0: `Type`
 #: Game/Levels/TypeWorld/L04_UnitType.lean:23
 msgid "The unit type can be found in the library of definitions in the folder §0."
 msgstr ""
 
+#. §0: `x y : Unit`
+#. §1: `x = y`
+#: Game/Levels/EqualityWorld/L08_UnitProposition.lean:15
+msgid "The unit type is a proposition: for §0, §1."
+msgstr ""
+
+#. §0: `Unit`
+#. §1: `()`
+#: Game/Levels/TypeWorld/L04_UnitType.lean:19
+msgid "The unit type §0 has a canonical element §1."
+msgstr ""
+
+#. §0: `Unit`
+#. §1: `()`
+#. §2: `⟨⟩`
+#. §3: `\\<>`
+#: Game/Levels/TypeWorld/L04_UnitType.lean:25
+msgid "The unit type §0 has a single canonical element, written §1. The notation §2, typed §3, denotes the same element."
+msgstr ""
+
 #: Game/Levels/AdvancedFunctionWorld/L12_BijectiveImpliesInvertible.lean:54
 msgid "The upshot of this level and the previous one is that in classical logic at least, a function is bijective if and only if it is invertible."
+msgstr ""
+
+#. §0: `swap`
+#. §1: `f : A → B → C`
+#. §2: `swap f : B → A → C`
+#. §3: `b : B`
+#. §4: `a : A`
+#. §5: `f a b : C`
+#: Game/Levels/FunctionWorld/L08_CompositionRevisited.lean:38
+msgid "The §0 function exchanges the inputs of a function of two variables. For a function with two variables §1, §2 is the function that sends §3 and §4 to §5."
 msgstr ""
 
 #. §0: `let`
@@ -5659,6 +7120,56 @@ msgid "The §0 tactic can also be used to decompose an element of a product type
 "Move on to Conjunction World to learn about the logical operation that is analogous to product types."
 msgstr ""
 
+#. §0: `have`
+#. §1: `p : P`
+#. §2: `h : P → Q`
+#. §3: `have q : Q := h p`
+#. §4: `q : Q`
+#. §5: `h p`
+#: Game/Levels/ImplicationWorld/L04_ComposingImplication.lean:42
+msgid "The §0 tactic can be used to add new hypotheses provided you can supply a proof. For example, given assumptions §1 and §2, type §3 to add a proof §4 defined by §5."
+msgstr ""
+
+#. §0: `ext`
+#. §1: `f g : A → B`
+#. §2: `f x = g x`
+#. §3: `x : A`
+#. §4: `ext`
+#: Game/Levels/AdvancedFunctionWorld/L13_FunctionExtensionality.lean:35
+msgid "The §0 tactic can be used to apply function extensionality, changing a goal involving proving equality between functions §1 into a goal of proving §2 for an arbitrary §3. The §4 tactic  applies similar extensionality lemmas that have been proven for other types."
+msgstr ""
+
+#. §0: `constructor`
+#: Game/Levels/ProductWorld/L01_Pairing.lean:33
+msgid "The §0 tactic can be used when the goal is a conjunction (among other settings) to split the goal into cases."
+msgstr ""
+
+#. §0: `apply`
+#. §1: `Q`
+#. §2: `h : P → Q`
+#. §3: `apply h`
+#. §4: `P`
+#. §5: `T`
+#. §6: `e : R → S → T`
+#. §7: `apply e`
+#. §8: `R`
+#. §9: `S`
+#: Game/Levels/FunctionWorld/L03_UsingFunctionsBackwards.lean:27
+msgid "The §0 tactic can be used when the goal matches the conclusion of an implication or the output type of a function. For example if the goal is §1 and there is a hypothesis §2, then §3 updates the goal to §4. If the goal is §5 and there is a hypothesis §6, then §7 produces two subgoals, one for each of §8 and §9."
+msgstr ""
+
+#. §0: `let`
+#. §1: `have`
+#. §2: `let`
+#. §3: `a : A`
+#. §4: `b : B`
+#. §5: `let p : A × B := ⟨a, b⟩`
+#. §6: `let f : A → B := fun _ ↦ b`
+#. §7: `b`
+#: Game/Levels/ProductWorld/L09_UniversalProperty.lean:53
+msgid "The §0 tactic is like §1, but for creating elements of types rather than proofs of propositions. The §2 tactic will add new elements to your context provided you can define them. For example, given elements §3 and §4, you can type §5 to add their pair to the context or type §6 to add the constant function at §7 to the context."
+msgstr ""
+
 #. §0: `induction`
 #. §1: `2 * d + 1 + 1 = 2 * (d + 1)`
 #. §2: `rfl`
@@ -5666,6 +7177,31 @@ msgstr ""
 msgid "The §0 tactic is now in your library.\n"
 "\n"
 "It is a bit surprising that the last equation §1 holds by §2. This has to do with the way that addition and multiplication are defined in Lean. We will explore the definition of addition in a future level."
+msgstr ""
+
+#. §0: `assumption`
+#: Game/Levels/TypeWorld/L01_Elements.lean:29
+msgid "The §0 tactic tries to solve the main goal using a hypothesis of compatible type, or else fails."
+msgstr ""
+
+#. §0: `intro`
+#. §1: `P → Q`
+#. §2: `intro p`
+#. §3: `p : P`
+#. §4: `Q`
+#. §5: `P → Q → R`
+#. §6: `intro p q`
+#. §7: `p : P`
+#. §8: `q : Q`
+#. §9: `R`
+#: Game/Levels/FunctionWorld/L01_IdentityFunction.lean:45
+msgid "The §0 tactic, short for *introduction*, is used to introduce one or more hypotheses when the goal is a function type or an implication. It can be used by itself or followed by names for those hypotheses. For example, when the goal is §1, type §2 to add an assumption §3 and update the goal to §4. When the goal is §5, type §6 to add assumptions §7 and §8 and update the goal to §9."
+msgstr ""
+
+#. §0: `Empty ⊕ (Empty → Empty)`
+#. §1: `(Empty → Empty) × (Empty → Empty)`
+#: Game/Levels/EmptyWorld/L07_BossLevel.lean:21
+msgid "There are functions in both directions between the types §0 and §1."
 msgstr ""
 
 #. §0: `P → Q`
@@ -5683,6 +7219,11 @@ msgid "There are two ways to prove that §0 under the assumption given below. Ca
 "You can also delete a proof attempt in line by line in §5 using the §6 button to the right of that line."
 msgstr ""
 
+#. §0: `P ∨ Q`
+#: Game/Levels/DisjunctionWorld/L01_IntroducingOr.lean:20
+msgid "There are two ways to prove §0 from the given hypotheses. Can you find them both?"
+msgstr ""
+
 #: Game/Levels/NegationWorld/L02_Negation.lean:28
 msgid "There are various ways to solve this level. You might enjoy searching for a shorter proof. For instance, there is a proof that takes just one line and involves eight characters."
 msgstr ""
@@ -5693,8 +7234,47 @@ msgstr ""
 msgid "There are various ways to use §0 and §1 to get a contradiction."
 msgstr ""
 
+#. §0: `and : Bool → Bool → Bool`
+#: Game/Levels/BooleanWorld/L03_Conjunction.lean:15
+msgid "There is a function §0 that captures the logical operation of conjunction."
+msgstr ""
+
+#. §0: `or : Bool → Bool → Bool`
+#: Game/Levels/BooleanWorld/L05_Disjunction.lean:17
+msgid "There is a function §0 that captures the logical operation of disjunction."
+msgstr ""
+
+#. §0: `pred : ℕ → ℕ`
+#. §1: `0`
+#. §2: `0`
+#. §3: `succ n`
+#. §4: `n`
+#: Game/Levels/NaturalNumbersWorld/L04_Recursion.lean:59
+msgid "There is a function §0 that sends §1 to §2 and §3 to §4."
+msgstr ""
+
+#. §0: `Bool`
+#. §1: `Bool.false`
+#: Game/Levels/BooleanWorld/L01_Negation.lean:50
+#: Game/Levels/BooleanWorld/L01_Negation.lean:53
+msgid "There is an element of type §0 called §1."
+msgstr ""
+
+#. §0: `(x : A) × B x`
+#. §1: `x : A`
+#. §2: `y : B x`
+#: Game/Levels/DependentWorld/L05_Currying.lean:38
+msgid "There is an equivalence between the type of dependent functions out of the dependent pair type §0 and the type of dependent functions of two variables §1 and §2 defined by currying and uncurrying."
+msgstr ""
+
 #: Game/Levels/NaturalNumbersWorld/L11_BossLevel.lean:30
 msgid "There is one remaining level in our game. Move on to Dependent World to encounter type forming operations that take as input families of types, the *dependent types* of dependent type theory."
+msgstr ""
+
+#. §0: `b`
+#. §1: `b && b = b || b`
+#: Game/Levels/QuantifierWorld/L04_IntroducingExistence.lean:27
+msgid "There is some boolean §0 so that §1"
 msgstr ""
 
 #: Game/Levels/ClassicalWorld/L02_Contrapositive.lean:32
@@ -6194,6 +7774,13 @@ msgstr ""
 msgid "Try §0."
 msgstr ""
 
+#. §0: `g : A → C`
+#. §1: `h : B → C`
+#. §2: `A ⊕ B → C`
+#: Game/Levels/CoproductWorld/L04_UniversalProperty.lean:42
+msgid "Two functions §0 and §1 combine to define a single function of type §2."
+msgstr ""
+
 #. §0: `P`
 #. §1: `Q`
 #. §2: `P`
@@ -6346,6 +7933,29 @@ msgstr ""
 
 #: Game/Levels/ProductWorld/L07_Uncurrying.lean:6
 msgid "Uncurrying"
+msgstr ""
+
+#. §0: `P`
+#. §1: `p : P`
+#. §2: `P`
+#: Game/Levels/TypeWorld/L02_Proofs.lean:21
+msgid "Under the hypothesis that we have a proposition §0 and a proof §1, we may conclude that §2 is true."
+msgstr ""
+
+#. §0: `A`
+#. §1: `a : A`
+#. §2: `A`
+#: Game/Levels/TypeWorld/L01_Elements.lean:22
+msgid "Under the hypothesis that we have a type §0 and an element §1, we may define an element of §2."
+msgstr ""
+
+#. §0: `A`
+#. §1: `B`
+#. §2: `x : A`
+#. §3: `y z : B`
+#. §4: `B`
+#: Game/Levels/TypeWorld/L03_ExactElements.lean:23
+msgid "Under the hypothesis that we have types §0 and §1 and elements §2 and §3, we may define an element of type §4."
 msgstr ""
 
 #: Game/Levels/EqualityWorld/L08_UnitProposition.lean:6
@@ -7658,6 +9268,70 @@ msgstr ""
 #. §2: `exact «{p}»`
 #: Game/Levels/AdvancedFunctionWorld/L06_ComposingInjectivity.lean:24
 msgid "Your goal §0 is very similar to one of your assumptions §1. Try §2."
+msgstr ""
+
+#: Game/Levels/NaturalNumbersWorld/L11_BossLevel.lean:21
+msgid "Zero is not the successor of any natural number."
+msgstr ""
+
+#. §0: `(P ∨ Q) ∧ (R ∨ S)`
+#. §1: `(P ∧ R) ∨ (P ∧ S) ∨ (Q ∧ R) ∨ (Q ∧ S)`
+#: Game/Levels/DisjunctionWorld/L08_MoreDistributivity.lean:16
+msgid "§0 holds if and only if §1 holds."
+msgstr ""
+
+#. §0: `P ∧ Q`
+#. §1: `Q ∧ P`
+#: Game/Levels/ConjunctionWorld/L03_Symmetry.lean:21
+#: Game/Levels/ConjunctionWorld/L06_CompoundImplication.lean:22
+#: Game/Levels/ConjunctionWorld/L07_MoreCompoundImplication.lean:18
+#: Game/Levels/DisjunctionWorld/L02_AndImpliesOr.lean:17
+msgid "§0 implies §1."
+msgstr ""
+
+#. §0: `rcases`
+#. §1: `cases`
+#. §2: `h : P ∨ Q`
+#. §3: `rcases h with p | q`
+#. §4: `cases h`
+#. §5: `p : P`
+#. §6: `q : Q`
+#: Game/Levels/CoproductWorld/L04_UniversalProperty.lean:62
+msgid "§0 is a tactic that will perform §1 recursively, according to a pattern. One use is to provide explicit names for variables in each subgoal. For example, given a hypothesis §2, §3 can be used in place of §4 to give hypotheses §5 in the first case and §6."
+msgstr ""
+
+#. §0: `P ∧ Q`
+#. §1: `Q ∧ P`
+#: Game/Levels/ConjunctionWorld/L04_LogicalEquivalence.lean:28
+#: Game/Levels/ConjunctionWorld/L08_CurryingImplication.lean:19
+#: Game/Levels/ConjunctionWorld/L09_UniversalProperty.lean:20
+#: Game/Levels/DisjunctionWorld/L04_Symmetry.lean:15
+#: Game/Levels/DisjunctionWorld/L05_UniversalProperty.lean:21
+msgid "§0 is true if and only if §1 is true."
+msgstr ""
+
+#. §0: `Bool.noConfusion`
+#. §1: `¬ (false = true)`
+#. §2: `¬ (true = false)`
+#: Game/Levels/BooleanWorld/L08_NotEqual.lean:43
+msgid "§0 proves §1 or §2 for booleans."
+msgstr ""
+
+#. §0: `¬ P`
+#. §1: `P`
+#. §2: `P → False`
+#. §3: `\\neg`
+#. §4: `¬`
+#: Game/Levels/NegationWorld/L02_Negation.lean:30
+msgid "§0, read as &ldquo; not §1&rdquo; is an abbreviation for §2. Use §3 to type §4."
+msgstr ""
+
+#. §0: `P ↔ Q`
+#. §1: `P`
+#. §2: `Q`
+#. §3: `(P → Q) ∧ (Q → P)`
+#: Game/Levels/ConjunctionWorld/L04_LogicalEquivalence.lean:9
+msgid "§0, read as &ldquo;§1 if and only if §2&rdquo; is an abbreviation for §3."
 msgstr ""
 
 #. §0: `cases «{p}»`

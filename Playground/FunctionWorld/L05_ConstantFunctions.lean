@@ -11,8 +11,7 @@ Can you figure out how to define this function?
 -/
 
 /-- For any types `A` and `B` and element `a : A`, there is a constant function `const a : B → A` that sends any `x : B` to the element `a : A`. -/
-example {A B : Type} (a : A) : B → A := by
-  sorry
+example {A B : Type} (a : A) : B → A := fun _ ↦ a
 
 /-!
 ## After the level

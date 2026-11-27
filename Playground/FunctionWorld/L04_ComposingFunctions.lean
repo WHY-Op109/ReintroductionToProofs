@@ -18,8 +18,7 @@ You can also delete a proof attempt line by line in `typewriter mode` using the 
 -/
 
 /-- Given functions `g : B → C` and `f : A → B`, define the composite function `g ∘ f : A → C` that sends `x : A` to `g (f x)`. -/
-example {A B C : Type} (g : B → C) (f : A → B) : A → C := by
-  sorry
+example {A B C : Type} (g : B → C) (f : A → B) : A → C := fun x ↦ g (f x)
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

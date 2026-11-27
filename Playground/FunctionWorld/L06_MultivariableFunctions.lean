@@ -25,8 +25,7 @@ This level can be solved by starting with `exact`, starting with `apply`, or sta
 -/
 
 /-- Given an element `a : A` and a function of two variables `f : A → B → C`, define a function from `B → C` by evaluating the first variable of `f` at the element `a`. -/
-example {A B C : Type} (a : A) (f : A → B → C) : B → C := by
-  sorry
+example {A B C : Type} (a : A) (f : A → B → C) : B → C := f a
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.
