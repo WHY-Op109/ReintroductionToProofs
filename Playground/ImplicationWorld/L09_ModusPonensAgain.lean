@@ -11,8 +11,7 @@ Can you see why the following theorem is another form of modus ponens?
 -/
 
 /-- If `P` is true, then if `P → Q` is true, then `Q` is true. -/
-example {P Q : Prop} : P → (P → Q) → Q := by
-  sorry
+example {P Q : Prop} : P → (P → Q) → Q := fun p f ↦ f p
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

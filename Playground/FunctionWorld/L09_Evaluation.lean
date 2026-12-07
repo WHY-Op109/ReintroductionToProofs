@@ -11,8 +11,7 @@ Your task in this level is to define the evaluation function.
 -/
 
 /-- Define the *evaluation* function that takes `a : A` and `f : A → B` to `f a : B`. -/
-example {A B : Type} : A → (A → B) → B := by
-  sorry
+example {A B : Type} : A → (A → B) → B := fun a f ↦ f a
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

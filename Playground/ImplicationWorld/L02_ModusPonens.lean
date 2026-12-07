@@ -11,8 +11,7 @@ This line of reasoning has the Latin name *modus ponens*.
 -/
 
 /-- If `P` is true and `P → Q` is true, then `Q` is true. -/
-example {P Q : Prop} (p : P) (h : P → Q) : Q := by
-  sorry
+example {P Q : Prop} (p : P) (h : P → Q) : Q := h p
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

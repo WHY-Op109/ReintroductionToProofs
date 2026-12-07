@@ -17,8 +17,7 @@ If it is helpful to review the `assumption` and `exact` tactics, you can read mo
 -/
 
 /-- If the proposition `P` is true, then `P` is true.-/
-example {P : Prop} (p : P) : P := by
-  sorry
+example {P : Prop} (p : P) : P := p
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

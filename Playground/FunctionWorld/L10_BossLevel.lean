@@ -11,8 +11,11 @@ Can you define it?
 -/
 
 /-- Given a function of type `((((V → F) → F) → F) → F)` there is a canonically defined function of type `(V → F) → F`. -/
-example {F V : Type} : ((((V → F) → F) → F) → F) → ((V → F) → F) := by
-  sorry
+example {F V : Type} : ((((V → F) → F) → F) → F) → ((V → F) → F) := fun f g ↦ f (fun h ↦ h g)
+  -- intro f g
+  -- apply f
+  -- intro h
+  -- exact h g
 
 /-!
 ## After the level

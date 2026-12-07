@@ -27,8 +27,10 @@ Practice using both forwards and backwards reasoning to solve this level.
 -/
 
 /-- If `P` is true, `P → Q` is true, and `Q → R` is true, then `R` is true. -/
-example {P Q R : Prop} (p : P) (h1 : P → Q) (h2 : Q → R) : R := by
-  sorry
+example {P Q R : Prop} (p : P) (h1 : P → Q) (h2 : Q → R) : R := h2 (h1 p)
+  -- apply h2
+  -- apply h1
+  -- exact p
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

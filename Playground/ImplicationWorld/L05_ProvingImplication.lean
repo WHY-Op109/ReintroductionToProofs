@@ -14,7 +14,8 @@ In this level, we will see that for any proposition `P`, `P → P` is true. Inde
 
 /-- For any proposition `P`, `P` implies `P` is true. -/
 example {P : Prop} : P → P := by
-  sorry
+  intro p
+  exact p
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

@@ -17,8 +17,12 @@ Your objective in this level is to prove the transitivity of implication.
 -/
 
 /-- If `P → Q`, then if `Q → R`, then `P → R`. -/
-example {P Q R : Prop} : (P → Q) → (Q → R) → (P → R) := by
-  sorry
+example {P Q R : Prop} : (P → Q) → (Q → R) → (P → R) := fun f g ↦ g ∘ f
+-- fun f ↦ (fun g ↦ (fun p ↦ g (f p)))
+  -- intros f g p
+  -- apply g
+  -- apply f
+  -- exact p
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

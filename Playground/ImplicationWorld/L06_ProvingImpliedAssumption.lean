@@ -11,8 +11,7 @@ It follows that `Q → P` is true, no matter whether `Q` is true or false. Can y
 -/
 
 /-- If `P` is true, then for any proposition `Q`, `Q → P` is always true. -/
-example {P Q : Prop} (p : P) : Q → P := by
-  sorry
+example {P Q : Prop} (p : P) : Q → P := fun _ ↦ p
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

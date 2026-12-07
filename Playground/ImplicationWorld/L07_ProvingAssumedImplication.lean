@@ -11,8 +11,7 @@ You can also delete a proof attempt in line by line in `typewriter mode` using t
 -/
 
 /-- If `P → Q` is true, then `P → Q` is true. -/
-example {P Q : Prop} (h : P → Q) : P → Q := by
-  sorry
+example {P Q : Prop} (h : P → Q) : P → Q := h
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.
