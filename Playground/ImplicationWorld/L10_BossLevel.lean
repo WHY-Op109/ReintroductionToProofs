@@ -1,4 +1,5 @@
 import Game.Levels.ImplicationWorld.L09_ModusPonensAgain
+import Aesop
 
 /-!
 # ImplicationWorld, level 10: Boss Level
@@ -14,8 +15,7 @@ To delete a proof (or proof attempt) and start over click on the button labelled
 
 /-- If `S → X`, `T → W`, `R → Y`, `W → Q`, `U → S`, `Y → T`, `X → V`, `Q → U`, `V → Z` and `P → R` are true then `P` implies `Z`. -/
 example {P Q R S T U V W X Y Z : Prop} : (S → X) → (T → W) → (R → Y) → (W → Q) → (U → S) → (Y → T) → (X → V) → (Q → U) → (V → Z) → (P → R)
-    → P → Z := by
-  sorry
+    → P → Z := fun f g h i j k l m n o p ↦ n (l (f (j (m (i (g (k (h (o p)))))))))
 
 /-!
 ## After the level
