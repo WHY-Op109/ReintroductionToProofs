@@ -24,7 +24,14 @@ Given `a : A`, `b : B`, and `c : C`, we may write `⟨a,b,c⟩ : A × B × C` to
 
 /-- Product types are associative: for types `A`, `B`, and `C`, there are canonical functions in each direction between the types `(A × B) × C` and `A × (B × C)`. -/
 example {A B C : Type} : (((A × B) × C) → (A × (B × C))) × ((A × (B × C)) → ((A × B) × C)) := by
-  sorry
+  constructor
+  · intro p
+    exact ⟨p.1.1, ⟨p.1.2, p.2⟩⟩
+  · intro q
+    exact ⟨⟨q.1, q.2.1⟩, q.2.2⟩
+
+example {A B C : Type} : (((A × B) × C) → (A × (B × C))) × ((A × (B × C)) → ((A × B) × C)) := ⟨fun p ↦ ⟨p.1.1, ⟨p.1.2, p.2⟩⟩, fun q ↦ ⟨⟨q.1, q.2.1⟩, q.2.2⟩⟩
+
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

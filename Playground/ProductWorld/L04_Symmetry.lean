@@ -15,8 +15,18 @@ Can you define this function?
 -- Alternatively, it possible to deconstruct `p : A × B` as a pair of elements using the tactic `cases p` (in which case Lean will generate variable names) or `rcases p with ⟨a , b⟩`.
 
 /-- Product types are symmetric: an element of type `A × B` has a corresponding element of type `B × A` with components swapped. -/
-example {A B : Type} : A × B → B × A := by
-  sorry
+example {A B : Type} : A × B → B × A := fun p ↦ p.swap
+
+  -- intro p
+  -- rcases p with ⟨a, b⟩
+  -- exact ⟨b, a⟩
+
+-- fun (a, b) ↦ (b, a)
+
+  -- intro p
+  -- constructor
+  -- · exact p.2
+  -- · exact p.1
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

@@ -19,8 +19,7 @@ The process of converting a function of type `A × B → C` to one of type `A �
 -/
 
 /-- Define the currying function, converting a function out of a product type into a function of two variables. -/
-example {A B C : Type} : (A × B → C) → (A → B → C) := by
-  sorry
+example {A B C : Type} : (A × B → C) → (A → B → C) := fun f ↦ (fun a ↦ (fun b ↦ f (a, b)))
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

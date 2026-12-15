@@ -11,8 +11,7 @@ Your task in this level is to define the second projection function.
 -/
 
 /-- Define the canonical function projecting from a product type to its second argument. -/
-example {A B : Type} : A × B → B := by
-  sorry
+example {A B : Type} : A × B → B := fun x ↦ x.2
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

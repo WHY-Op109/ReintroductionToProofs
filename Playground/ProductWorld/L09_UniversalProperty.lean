@@ -25,8 +25,7 @@ Practice using the `let` tactic while solving this level.
 namespace ReintroductionToProofs
 
 /-- A pair of functions `g : X → A` and `h : X → A` may be combined into a single function from `X` to the product type `A × B`. -/
-example {X A B : Type} : (X → A) × (X → B) → (X → A × B) := by
-  sorry
+example {X A B : Type} : (X → A) × (X → B) → (X → A × B) := fun (f, g) ↦ (fun x ↦ (f x, g x))
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

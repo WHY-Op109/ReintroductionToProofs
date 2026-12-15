@@ -19,8 +19,7 @@ Your task in this level is to define a function that extracts the component func
 namespace ReintroductionToProofs
 
 /-- A function into a product type decomposes into a pair of component functions. -/
-example {X A B : Type} : (X → A × B) → (X → A) × (X → B) := by
-  sorry
+example {X A B : Type} : (X → A × B) → (X → A) × (X → B) := fun f ↦ ⟨fun x ↦ (f x).1 , fun x ↦ (f x).2⟩
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

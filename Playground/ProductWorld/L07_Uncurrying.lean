@@ -9,8 +9,7 @@ The process of converting a function of type  `A → B → C` to one of type `A 
 -/
 
 /-- Define the uncurrying function, converting a function of two variables into a function out of a product type. -/
-example {A B C : Type} : (A → B → C) → (A × B → C) := by
-  sorry
+example {A B C : Type} : (A → B → C) → (A × B → C) := fun f ↦ (fun (a, b) ↦ f a b)
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

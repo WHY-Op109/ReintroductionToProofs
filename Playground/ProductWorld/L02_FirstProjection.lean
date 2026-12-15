@@ -15,8 +15,7 @@ Your task in this level is to define the first projection function.
 -/
 
 /-- Define the canonical function projecting from a product type to its first argument. -/
-example {A B : Type} : A × B → A := by
-  sorry
+example {A B : Type} : A × B → A := fun x ↦ x.1
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

@@ -17,8 +17,7 @@ When the goal is a product type `A × B`, typing `constructor` will produce two 
 -/
 
 /-- By pairing any element `a : A` with any element `b : B`, there is an element `⟨a, b⟩ : A × B`. -/
-example {A B : Type} (a : A) (b : B) : A × B := by
-  sorry
+example {A B : Type} (a : A) (b : B) : A × B := (a, b)
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.
