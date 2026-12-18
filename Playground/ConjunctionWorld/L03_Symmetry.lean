@@ -13,8 +13,7 @@ Can you prove this?
 -/
 
 /-- `P ∧ Q` implies `Q ∧ P`. -/
-example {P Q : Prop} : P ∧ Q → Q ∧ P := by
-  sorry
+example {P Q : Prop} : P ∧ Q → Q ∧ P := fun p ↦ And.intro p.2 p.1
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

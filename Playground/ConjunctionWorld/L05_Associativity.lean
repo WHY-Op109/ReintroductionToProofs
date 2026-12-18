@@ -18,8 +18,23 @@ Your goal in this level is to prove the associativity of conjunction.
 -/
 
 /-- Conjunction is associative: `(P ∧ Q) ∧ R` is true if and only if `P ∧ (Q ∧ R)` is true. -/
-example {P Q R : Prop} : (P ∧ Q) ∧ R ↔ P ∧ (Q ∧ R) := by
-  sorry
+example {P Q R : Prop} : (P ∧ Q) ∧ R ↔ P ∧ (Q ∧ R) :=
+  Iff.intro
+    (fun ⟨⟨hp, hq⟩, hr⟩ ↦ ⟨hp, ⟨hq, hr⟩⟩)
+    (fun ⟨hp, ⟨hq, hr⟩⟩ ↦ ⟨⟨hp, hq⟩, hr⟩)
+
+example {P Q R : Prop} : (P ∧ Q) ∧ R ↔ P ∧ (Q ∧ R) :=
+  ⟨fun ⟨⟨hp, hq⟩, hr⟩ ↦ ⟨hp, ⟨hq, hr⟩⟩, fun ⟨hp, ⟨hq, hr⟩⟩ ↦ ⟨⟨hp, hq⟩, hr⟩⟩
+
+example {P Q R : Prop} : (P ∧ Q) ∧ R ↔ P ∧ (Q ∧ R) :=
+  Iff.intro
+    (fun | ⟨⟨hp, hq⟩, hr⟩ => ⟨hp, ⟨hq, hr⟩⟩)
+    (fun | ⟨hp, ⟨hq, hr⟩⟩ => ⟨⟨hp, hq⟩, hr⟩)
+
+example {P Q R : Prop} : (P ∧ Q) ∧ R ↔ P ∧ (Q ∧ R) :=
+  Iff.intro
+    (fun h => match h with | ⟨⟨hp, hq⟩, hr⟩ => ⟨hp, ⟨hq, hr⟩⟩)
+    (fun h => match h with | ⟨hp, ⟨hq, hr⟩⟩ => ⟨⟨hp, hq⟩, hr⟩)
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

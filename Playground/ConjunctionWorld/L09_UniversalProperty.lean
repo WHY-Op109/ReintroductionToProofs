@@ -16,8 +16,16 @@ This notation is justified by the analogy between proofs of implications like `h
 -/
 
 /-- `(P → Q) ∧ (P → R)` is true if and only if `P → (Q ∧ R)` is true. -/
-example {P Q R : Prop} : (P → Q) ∧ (P → R) ↔ P → Q ∧ R := by
-  sorry
+example {P Q R : Prop} : (P → Q) ∧ (P → R) ↔ P → Q ∧ R :=
+  ⟨fun ⟨hf, hg⟩ => (fun p => ⟨hf p, hg p⟩), fun f => ⟨fun hp => (f hp).1, fun hp => (f hp).2⟩⟩
+
+example {P Q R : Prop} : (P → Q) ∧ (P → R) ↔ P → Q ∧ R :=
+  { mp := fun ⟨hf, hg⟩ => (fun p => ⟨hf p, hg p⟩)
+    mpr := fun f => ⟨fun hp => (f hp).1, fun hp => (f hp).2⟩}
+
+example {P Q R : Prop} : (P → Q) ∧ (P → R) ↔ P → Q ∧ R :=
+  { mp := fun h => match h with | ⟨hf, hg⟩ => (fun p => ⟨hf p, hg p⟩)
+    mpr := fun h => match h with | f => ⟨fun hp => (f hp).1, fun hp => (f hp).2⟩}
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

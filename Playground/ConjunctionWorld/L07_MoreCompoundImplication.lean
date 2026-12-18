@@ -9,8 +9,7 @@ We now show that `P → Q → R` implies `P ∧ Q → R`.
 -/
 
 /-- `P → Q → R` implies `P ∧ Q → R`. -/
-theorem And.uncurry {P Q R : Prop} (h : P → Q → R) : P ∧ Q → R := by
-  sorry
+theorem And.uncurry {P Q R : Prop} (h : P → Q → R) : P ∧ Q → R := fun ⟨hp, hq⟩ ↦ h hp hq
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

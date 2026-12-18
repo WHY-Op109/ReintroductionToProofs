@@ -52,6 +52,6 @@ We are now ready for the Boss Level of Product World.
 -/
 
 def Prod.lift {X A B : Type} : (X → A) × (X → B) → (X → A × B) :=
-  fun f x ↦ ⟨f.1 x, f.2 x⟩
+  fun f x ↦ (f.1 x, f.2 x)
 
 end ReintroductionToProofs

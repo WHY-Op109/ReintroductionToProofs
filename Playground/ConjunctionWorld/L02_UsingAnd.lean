@@ -9,8 +9,7 @@ Collectively, this expresses the pair of elimination rules for the logical opera
 -/
 
 /-- If `P ∧ Q` is true then `P ∧ Q` is true. -/
-example {P Q : Prop} (h : P ∧ Q) : P ∧ Q := by
-  sorry
+example {P Q : Prop} (h : P ∧ Q) : P ∧ Q := And.intro h.1 h.2
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

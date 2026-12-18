@@ -13,8 +13,7 @@ Use the tactic `constructor` to ask Lean to break up the goal of proving `P ∧ 
 -/
 
 /-- If `P` is true and `Q` is true, then `P ∧ Q` is true. -/
-example {P Q : Prop} (p : P) (q : Q) : P ∧ Q := by
-  sorry
+example {P Q : Prop} (p : P) (q : Q) : P ∧ Q := And.intro p q
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

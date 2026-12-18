@@ -13,8 +13,7 @@ Your task in this level is to prove this implication.
 -/
 
 /-- `P ∧ Q → R` implies `P → Q → R`. -/
-theorem And.curry {P Q R : Prop} (h : P ∧ Q → R) : P → Q → R := by
-  sorry
+theorem And.curry {P Q R : Prop} (h : P ∧ Q → R) : P → Q → R :=  fun p ↦ (fun q ↦ h ⟨p, q⟩)
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

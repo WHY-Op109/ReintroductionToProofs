@@ -12,6 +12,15 @@ Good luck!
 
 /-- If `P`, `R → S ∧ T`, `U → P → R`, `(U → Y) → Z`, `W ∧ T ∧ V → X ∧ Y`, and `S → V ∧ W` are true, then `Z` is true. -/
 example {P Q R S T U V W X Y Z : Prop} : P → (R → S ∧ T) → (U → P → R) → ((U → Y) → Z) → (W ∧ T ∧ V → X ∧ Y) → (S → V ∧ W) → Z := by
+  intros hp hf hg hi hj hk
+  apply hi
+  intro hu
+  let hr := hg hu hp
+  let hs := (hf hr).1
+  let ht := (hf hr).2
+  let hv := (hk hs).1
+  let hw := (hk hs).2
+  let ht := (hf hr).2
   sorry
 
 /-!

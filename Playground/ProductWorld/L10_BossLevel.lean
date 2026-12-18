@@ -15,26 +15,13 @@ The `let` tactic, which is now in your library, may be helpful for making partia
 
 /-- Given functions of types `B × D → M`, `E → Y × N`, `A → M → X`, and `C → N → Z`, there is a function from the product type `A × B × C × D × E` to the product type `X × Y × Z`. -/
 example {A B C D E M N X Y Z : Type} :
-  (B × D → M) → (E → Y × N) → (A → M → X) → (C → N → Z) → (A × B × C × D × E → X × Y × Z) := by
-  intros f g h i p
-  rcases p with ⟨a, q⟩
-  rcases q with ⟨b, r⟩
-  rcases r with ⟨c, s⟩
-  rcases s with ⟨d, e⟩
-  constructor
-  · apply h
-    · exact a
-    · apply f
-      exact (b, d)
-  · constructor
-    · exact (g e).1
-    · exact i c ((g e).2)
+  (B × D → M) → (E → Y × N) → (A → M → X) → (C → N → Z) → (A × B × C × D × E → X × Y × Z) := by sorry
 
 example {A B C D E M N X Y Z : Type} :
   (B × D → M) → (E → Y × N) → (A → M → X) → (C → N → Z) → (A × B × C × D × E → X × Y × Z) :=
   fun f g h i p ↦
     let (a, b, c, d, e) := p
-    ⟨h p.1 (f b d , ⟨_,_⟩⟩
+    ⟨h a (f (b, d)), ⟨(g e).1 , i c (g e).2⟩⟩
 
 /-!
 ## After the level
