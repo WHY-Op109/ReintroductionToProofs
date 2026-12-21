@@ -15,8 +15,7 @@ Note that `Sum.inl, Sum.inr : A → A ⊕ A` are *different functions* (as long 
 -/
 
 /-- For any `b : B`, there is an element `Sum.inr b : A ⊕ B`. -/
-example {A B : Type} (b : B) : A ⊕ B := by
-  sorry
+example {A B : Type} (b : B) : A ⊕ B := Sum.inr b
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

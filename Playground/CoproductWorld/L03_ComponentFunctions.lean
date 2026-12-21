@@ -17,8 +17,7 @@ Your task in this level is to define this operation, which splits a function out
 namespace ReintroductionToProofs
 
 /-- A function of type `A ⊕ B → C` may be split into component functions of types `A → C` and `B → C`. -/
-example {A B C : Type} : (A ⊕ B → C) → (A → C) × (B → C) := by
-  sorry
+example {A B C : Type} : (A ⊕ B → C) → (A → C) × (B → C) := fun f => (fun a => f (Sum.inl a), fun b => f (Sum.inr b))
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

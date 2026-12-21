@@ -32,9 +32,18 @@ def ReintroductionToProofs.Sum.lift {A B C : Type} (g : A → C) (h : B → C) :
 
 namespace ReintroductionToProofs
 
+example {A B : Type} : Sum A B = (A ⊕ B) := rfl
+
+def Sum.lift {A B C : Type} (g : A → C) (h : B → C) : (A ⊕ B → C) := by
+  
+  sorry
+
 /-- Two functions `g : A → C` and `h : B → C` combine to define a single function of type `A ⊕ B → C`. -/
 example {A B C : Type} (g : A → C) (h : B → C) : (A ⊕ B → C) := by
   sorry
+
+end ReintroductionToProofs
+
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.

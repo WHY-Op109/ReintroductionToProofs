@@ -21,7 +21,22 @@ example {P Q R S T U V W X Y Z : Prop} : P → (R → S ∧ T) → (U → P → 
   let hv := (hk hs).1
   let hw := (hk hs).2
   let ht := (hf hr).2
-  sorry
+  exact (hj ⟨hw, ⟨ht, hv⟩⟩).2
+
+example {P Q R S T U V W X Y Z : Prop} : P → (R → S ∧ T) → (U → P → R) → ((U → Y) → Z) → (W ∧ T ∧ V → X ∧ Y) → (S → V ∧ W) → Z :=
+  fun hp hf hg hi hj hk => hi (fun hu =>
+    let ⟨hs, ht⟩ := hf (hg hu hp)
+    let ⟨hv, hw⟩ := hk hs
+    (hj ⟨hw, ⟨ht, hv⟩⟩).2)
+
+
+example {P Q R S T U V W X Y Z : Prop} : P → (R → S ∧ T) → (U → P → R) → ((U → Y) → Z) → (W ∧ T ∧ V → X ∧ Y) → (S → V ∧ W) → Z := by
+  intros hp hf hg hi hj hk
+  apply hi
+  intro hu
+  obtain ⟨hs, ht⟩ := hf (hg hu hp)
+  obtain ⟨hv, hw⟩ := hk hs
+  exact (hj ⟨hw, ht, hv⟩).2
 
 /-!
 ## After the level

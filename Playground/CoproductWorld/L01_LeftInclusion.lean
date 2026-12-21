@@ -13,8 +13,7 @@ The tactic `left` has the same effect. When the goal is a coproduct type `A ⊕ 
 -/
 
 /-- For any `a : A`, there is an element `Sum.inl a : A ⊕ B`. -/
-example {A B : Type} (a : A) : A ⊕ B := by
-  sorry
+example {A B : Type} (a : A) : A ⊕ B := Sum.inl a
 
 /-
 The hints that the game shows along its sample proof. `{x}` stands for the name of a hypothesis or variable in your proof.
